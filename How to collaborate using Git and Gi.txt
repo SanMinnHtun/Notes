@@ -1,0 +1,116 @@
+How to collaborate using Git and GitHub??
+
+#Step 1==> Create the Team Repository (Leader)
+
+Click New Repository
+
+Name it (e.g., team-project)
+
+Add a README.md
+
+Click Create repository
+
+Go to Settings → Collaborators → Add people
+
+Invite your teammates (by username or email)
+
+Each member accepts the invitation by email
+
+
+#Step 2==> Click File → Clone repository
+
+Choose the team repository (it appears under “Your repositories”)
+
+Choose a folder to store it → click Clone
+
+
+#Step 3==>To avoid conflicts, everyone works on their own branch:
+
+In the top bar, click Current branch → New branch
+
+Name it something clear:
+
+feature-login
+
+fix-footer
+
+Click Create branch
+
+
+#Step 4==>Open the project folder in your editor (VS Code, etc.).
+Add or edit files (for example, index.html or main.py).
+
+When you return to GitHub Desktop, you’ll see:
+
+List of changed files
+
+A preview of the changes
+
+
+Step 5==>In GitHub Desktop:
+
+At the bottom left, write a summary (e.g., “Add login form”)
+
+Optionally, add a description
+
+Click Commit to feature-login
+
+This saves your changes locally.
+
+
+Step 6==>After committing:
+
+Click Push origin (top bar)
+
+Now your branch and commits are uploaded to GitHub.
+
+Step 7==>
+
+You’ll see a message:
+“Your branch is ahead of main — Create Pull Request”
+
+Click Create Pull Request
+
+GitHub Desktop will open your browser to GitHub’s PR page
+
+Fill in:
+
+Title: short and clear
+
+Description: what you changed
+
+Base branch: main
+
+Compare branch: your branch (feature-login)
+
+Click Create Pull Request
+
+Step 8==> Now your teammates can:
+
+Review the PR
+
+Comment or approve
+
+Once approved → click Merge pull request
+
+Then click Confirm merge
+
+Step 9==> After merging:
+
+Go back to GitHub Desktop
+
+Switch to the main branch
+(Current branch → main)
+
+Click Fetch origin
+
+Then Pull origin
+
+
+//////////////////////////////////////////////////////////
+Optional: Delete Old Branches
+
+In GitHub Desktop:
+
+Go to Branch → Delete (or on GitHub website)
+This keeps the repo clean.

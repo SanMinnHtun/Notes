@@ -1,0 +1,56 @@
+How to use Git Commands???
+
+Option-1
+_____________
+=>Install Git for Windows
+.
+=>It gives you a special terminal called Git Bash.
+
+=>Open it → you can type Git commands directly there.
+
+//Example//
+
+git init
+git add .
+git commit -m "Initial commit"
+git push origin main
+
+___________________________________________________________
+
+Option-2
+_________
+
+
+If you use Visual Studio Code (a common and professional setup):
+
+Open your project folder in VS Code.
+
+Press Ctrl + ` (backtick) → it opens the built-in terminal.
+
+Run all Git commands there — same as in Git Bash.
+
+//Example//
+
+git status
+git checkout -b feature/homepage
+git commit -m "feat: add homepage"
+git push origin feature/homepage
+
+_________________________________________________________________
+
+Option-3
+__________
+
+If you prefer not to type commands, GitHub Desktop gives a graphical interface.
+
+You click buttons instead of typing commands.
+
+It’s great for beginners but limited for advanced workflows.
+
+__________________________________________________________________________
+
+🧰 Professional Developers Usually Use:
+
+✅ VS Code terminal (most popular)
+✅ Git Bash or Mac Terminal
+❌ Not the GitHub website (that’s only for pull requests, viewing code, etc.)
