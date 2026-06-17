@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<!-- saved from url=(0450)https://author-ide.skills.network/render?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZF9pbnN0cnVjdGlvbnNfdXJsIjoiaHR0cHM6Ly9jZi1jb3Vyc2VzLWRhdGEuczMudXMuY2xvdWQtb2JqZWN0LXN0b3JhZ2UuYXBwZG9tYWluLmNsb3VkL01HNndpV2g2TG14d3M5Y3F4bVNKWkEvQ29kaW5nJTIwQ2hlYXRzaGVldCUyME1vZHVsZSUyMDItdjEubWQ_dD0xNzUxNTQ0NzQ3IiwidG9vbF90eXBlIjoidGhlaWEiLCJhdGxhc19maWxlX2lkIjoyOTMyMDYsImFkbWluIjpmYWxzZSwiaWF0IjoxNzUxNTQ0NzQ3fQ.-l1oGQfBeKWMB_Ac_NhEdSYZCfXVBaX-brmItiWi6dI -->
+<html lang="en" style="overflow: hidden;"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style>body {transition: opacity ease-in 0.2s; } 
+body[unresolved] {opacity: 0; display: block; overflow: hidden; position: relative; } 
+</style>
+    
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Cache-Control" content="no-siteapp">
+    <meta name="renderer" content="webkit">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="keywords" content="Editor.md,editor,Markdown Editor,Markdown">
+    <meta name="description" content="Skills Network Author IDE">
+    <title>Skills Network Editor</title>
+    <style data-tippy-stylesheet="">.tippy-box[data-animation=fade][data-state=hidden]{opacity:0}[data-tippy-root]{max-width:calc(100vw - 10px)}.tippy-box{position:relative;background-color:#333;color:#fff;border-radius:4px;font-size:14px;line-height:1.4;white-space:normal;outline:0;transition-property:transform,visibility,opacity}.tippy-box[data-placement^=top]>.tippy-arrow{bottom:0}.tippy-box[data-placement^=top]>.tippy-arrow:before{bottom:-7px;left:0;border-width:8px 8px 0;border-top-color:initial;transform-origin:center top}.tippy-box[data-placement^=bottom]>.tippy-arrow{top:0}.tippy-box[data-placement^=bottom]>.tippy-arrow:before{top:-7px;left:0;border-width:0 8px 8px;border-bottom-color:initial;transform-origin:center bottom}.tippy-box[data-placement^=left]>.tippy-arrow{right:0}.tippy-box[data-placement^=left]>.tippy-arrow:before{border-width:8px 0 8px 8px;border-left-color:initial;right:-7px;transform-origin:center left}.tippy-box[data-placement^=right]>.tippy-arrow{left:0}.tippy-box[data-placement^=right]>.tippy-arrow:before{left:-7px;border-width:8px 8px 8px 0;border-right-color:initial;transform-origin:center right}.tippy-box[data-inertia][data-state=visible]{transition-timing-function:cubic-bezier(.54,1.5,.38,1.11)}.tippy-arrow{width:16px;height:16px;color:#333}.tippy-arrow:before{content:"";position:absolute;border-color:transparent;border-style:solid}.tippy-content{position:relative;padding:5px 9px;z-index:1}</style><link rel="stylesheet" href="./CheatCode for De[[dive into S[ringBoot_files/style.css">
+    <link rel="stylesheet" href="./CheatCode for De[[dive into S[ringBoot_files/editormd.css">
+    <link rel="stylesheet" href="./CheatCode for De[[dive into S[ringBoot_files/custom.css">
+    <link rel="stylesheet" href="./CheatCode for De[[dive into S[ringBoot_files/custom_popover.css">
+    <link rel="shortcut icon" href="https://author-ide.skills.network/public/images/SN_favicon.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="./CheatCode for De[[dive into S[ringBoot_files/bootstrap.min.css">
+    <script src="./CheatCode for De[[dive into S[ringBoot_files/comms.js.download"></script>
+    <script defer="" src="./CheatCode for De[[dive into S[ringBoot_files/cdn.min.js.download"></script>
+<script type="application/ld+json">{"@context":"http://schema.org/","@type":"Article"}</script><script id="editormd-lib-xss" type="text/javascript" src="./CheatCode for De[[dive into S[ringBoot_files/xss.js.download"></script><link type="text/css" rel="stylesheet" href="./CheatCode for De[[dive into S[ringBoot_files/codemirror.min.css"><link type="text/css" rel="stylesheet" href="./CheatCode for De[[dive into S[ringBoot_files/foldgutter.css"><script id="editormd-lib-codemirror-codemirror-min" type="text/javascript" src="./CheatCode for De[[dive into S[ringBoot_files/codemirror.min.js.download"></script><script id="editormd-lib-codemirror-modes-min" type="text/javascript" src="./CheatCode for De[[dive into S[ringBoot_files/modes.min.js.download"></script><script id="editormd-lib-codemirror-addons-min" type="text/javascript" src="./CheatCode for De[[dive into S[ringBoot_files/addons.min.js.download"></script><script id="editormd-lib-marked-min" type="text/javascript" src="./CheatCode for De[[dive into S[ringBoot_files/marked.min.js.download"></script><script id="editormd-lib-prettify-min" type="text/javascript" src="./CheatCode for De[[dive into S[ringBoot_files/prettify.min.js.download"></script><script id="editormd-lib-raphael-min" type="text/javascript" src="./CheatCode for De[[dive into S[ringBoot_files/raphael.min.js.download"></script><script id="editormd-lib-underscore-min" type="text/javascript" src="./CheatCode for De[[dive into S[ringBoot_files/underscore.min.js.download"></script><script id="editormd-lib-flowchart-min" type="text/javascript" src="./CheatCode for De[[dive into S[ringBoot_files/flowchart.min.js.download"></script><script id="editormd-lib-jquery-flowchart-min" type="text/javascript" src="./CheatCode for De[[dive into S[ringBoot_files/jquery.flowchart.min.js.download"></script><script id="editormd-lib-sequence-diagram-min" type="text/javascript" src="./CheatCode for De[[dive into S[ringBoot_files/sequence-diagram.min.js.download"></script><link type="text/css" rel="stylesheet" href="./CheatCode for De[[dive into S[ringBoot_files/katex.min.css"><script id="https:-cdnjs-cloudflare-com-ajax-libs-KaTeX-0-15-6-katex-min" type="text/javascript" src="./CheatCode for De[[dive into S[ringBoot_files/katex.min.js.download"></script><link type="text/css" rel="stylesheet" href="./CheatCode for De[[dive into S[ringBoot_files/katex.min.css"><script id="https:-cdnjs-cloudflare-com-ajax-libs-KaTeX-0-15-6-katex-min" type="text/javascript" src="./CheatCode for De[[dive into S[ringBoot_files/katex.min.js.download"></script></head>
+
+<body style="overflow: hidden;">
+    <div id="layout">
+    <div id="test-editormd" class="editormd editormd-vertical editormd-theme-default editormd-fullscreen" style="width: 502px; height: 584px;">
+        <textarea style="display:none;" class="editormd-markdown-textarea" placeholder="Enjoy Markdown! coding now..." name="test-editormd-markdown-doc">::page{title="Coding Cheat Sheet: Deepdive into Spring Boot"}
+
+&lt;img src="https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/7r8FQ_p5PK-y2MjZGh3k2Q/SKE.png"  width="120" height="60"&gt;
+
+
+This reading provides a reference list of code you\'ll encounter as you learn and use the Spring framework in Java. Understanding these concepts will help you write and debug Java programs that utilize the Spring framework. Let\'s explore the following Java coding concepts:
+- Creating a Spring Boot application
+- Managing a Spring Boot application
+- REST API versioning
+- Sending and receiving data using REST API parameters
+
+Keep this summary reading available as a reference as you progress through your course, and refer to this reading as you begin coding with Java after this course!
+
+::page{title="Creating a Spring Boot application"}
+
+Spring Boot simplifies Java application development by streamlining configuration and setup.
+
+| **Description** | **Example** |
+|---------------|------------|
+| **Creating a simple controller:** &lt;br&gt; A controller handles web requests in Spring Boot. The `BookController` class defines an endpoint that returns book information. | &lt;pre&gt;package com.example.bookfinder.controller;&lt;br&gt;&lt;br&gt;import org.springframework.web.bind.annotation.GetMapping;&lt;br&gt;import org.springframework.web.bind.annotation.RestController;&lt;br&gt;&lt;br&gt;@RestController&lt;br&gt;public class BookController {&lt;br&gt;&lt;br&gt;    @GetMapping("/book")&lt;br&gt;    public String getBook() {&lt;br&gt;        return "Effective Java by Joshua Bloch";&lt;br&gt;    }&lt;br&gt;}&lt;/pre&gt; |
+| **Using getters and setters:** &lt;br&gt; In Java, getters and setters are used to access the private variables of a class. Let\'s create a simple `Book` class with some properties. | &lt;pre&gt;package com.example.bookfinder.model;&lt;br&gt;&lt;br&gt;public class Book {&lt;br&gt;&lt;br&gt;    private String title;&lt;br&gt;    private String author;&lt;br&gt;&lt;br&gt;    public Book(String title, String author) {&lt;br&gt;        this.title = title;&lt;br&gt;        this.author = author;&lt;br&gt;    }&lt;br&gt;&lt;br&gt;    public String getTitle() {&lt;br&gt;        return title;&lt;br&gt;    }&lt;br&gt;&lt;br&gt;    public void setTitle(String title) {&lt;br&gt;        this.title = title;&lt;br&gt;    }&lt;br&gt;&lt;br&gt;    public String getAuthor() {&lt;br&gt;        return author;&lt;br&gt;    }&lt;br&gt;&lt;br&gt;    public void setAuthor(String author) {&lt;br&gt;        this.author = author;&lt;br&gt;    }&lt;br&gt;}&lt;/pre&gt; |
+| **Logging in Spring Boot:** &lt;br&gt; Logging helps track application behavior. The `Logger` is used to log messages in a Spring Boot application. Here, `LoggerFactory` creates a logger for `BookController`. | &lt;pre&gt;package com.example.bookfinder.controller;&lt;br&gt;&lt;br&gt;import org.slf4j.Logger;&lt;br&gt;import org.slf4j.LoggerFactory;&lt;br&gt;import org.springframework.web.bind.annotation.GetMapping;&lt;br&gt;import org.springframework.web.bind.annotation.RestController;&lt;br&gt;&lt;br&gt;@RestController&lt;br&gt;public class BookController {&lt;br&gt;&lt;br&gt;    private static final Logger logger = LoggerFactory.getLogger(BookController.class);&lt;br&gt;&lt;br&gt;    @GetMapping("/book")&lt;br&gt;    public String getBook() {&lt;br&gt;        logger.info("getBook() method called");&lt;br&gt;        return "Effective Java by Joshua Bloch";&lt;br&gt;    }&lt;br&gt;}&lt;/pre&gt; |
+
+::page{title="Managing a Spring Boot application"}
+
+| **Description** | **Example** |
+|---------------|------------|
+| **Using Maven:** &lt;br&gt; Ensure your `pom.xml` has the following configuration under the `&lt;build&gt;` tag. | &lt;pre&gt;&lt;build&gt;&lt;br&gt;    &lt;plugins&gt;&lt;br&gt;        &lt;plugin&gt;&lt;br&gt;            &lt;groupId&gt;org.springframework.boot&lt;/groupId&gt;&lt;br&gt;            &lt;artifactId&gt;spring-boot-maven-plugin&lt;/artifactId&gt;&lt;br&gt;        &lt;/plugin&gt;&lt;br&gt;    &lt;/plugins&gt;&lt;br&gt;&lt;/build&gt;&lt;/pre&gt; |
+| **Running Maven package command:** &lt;br&gt; This will create a JAR file in the `target` directory. | &lt;pre&gt;mvn clean package&lt;/pre&gt; |
+| **Versioning in JAR** &lt;br&gt; Specify the version in `pom.xml` to track changes and updates. | &lt;pre&gt;&lt;version&gt;1.0.0-SNAPSHOT&lt;/version&gt;&lt;/pre&gt; |
+| **Adding dependencies in Maven:** &lt;br&gt; Add dependencies inside the `&lt;dependencies&gt;` section of `pom.xml`. | &lt;pre&gt;&lt;dependencies&gt;&lt;br&gt;    &lt;dependency&gt;&lt;br&gt;        &lt;groupId&gt;org.springframework.boot&lt;/groupId&gt;&lt;br&gt;        &lt;artifactId&gt;spring-boot-starter-web&lt;/artifactId&gt;&lt;br&gt;    &lt;/dependency&gt;&lt;br&gt;&lt;/dependencies&gt;&lt;/pre&gt; |
+| **Exception handling - Custom exception:** &lt;br&gt; Define a custom exception class for better error handling. | &lt;pre&gt;public class CustomException extends RuntimeException {&lt;br&gt;    public CustomException(String message) {&lt;br&gt;        super(message);&lt;br&gt;    }&lt;br&gt;}&lt;/pre&gt; |
+| **Exception handling - Using `@ExceptionHandler`:** &lt;br&gt; Handle exceptions at the controller level. | &lt;pre&gt;@RestController&lt;br&gt;public class MyController {&lt;br&gt;    @GetMapping("/example")&lt;br&gt;    public String example() {&lt;br&gt;        throw new CustomException("This is a custom exception message.");&lt;br&gt;    }&lt;br&gt;&lt;br&gt;    @ExceptionHandler(CustomException.class)&lt;br&gt;    public ResponseEntity&lt;String&gt; handleCustomException(CustomException ex) {&lt;br&gt;        return new ResponseEntity&lt;&gt;(ex.getMessage(), HttpStatus.BAD_REQUEST);&lt;br&gt;    }&lt;br&gt;}&lt;/pre&gt; |
+| **Exception handling - Using `@ControllerAdvice`:** &lt;br&gt; Handle exceptions globally across all controllers. | &lt;pre&gt;@ControllerAdvice&lt;br&gt;public class GlobalExceptionHandler {&lt;br&gt;    @ExceptionHandler(CustomException.class)&lt;br&gt;    public ResponseEntity&lt;String&gt; handleCustomException(CustomException ex) {&lt;br&gt;        return new ResponseEntity&lt;&gt;(ex.getMessage(), HttpStatus.BAD_REQUEST);&lt;br&gt;    }&lt;br&gt;&lt;br&gt;    @ExceptionHandler(Exception.class)&lt;br&gt;    public ResponseEntity&lt;String&gt; handleGeneralException(Exception ex) {&lt;br&gt;        return new ResponseEntity&lt;&gt;("An error occurred: " + ex.getMessage(), HttpStatus.INTERNAL_SERVER_ERROR);&lt;br&gt;    }&lt;br&gt;}&lt;/pre&gt; |
+| **Application properties in YAML:** &lt;br&gt; Convert application properties to YAML format. | &lt;pre&gt;server:&lt;br&gt;  port: 9090&lt;/pre&gt; |
+
+::page{title="REST API versioning"}
+
+| **Description** | **Example** |
+|---------------|------------|
+| **Defining a simple REST controller (Version 1):** &lt;br&gt; Create a Spring Boot REST controller to handle API requests for version 1. | &lt;pre&gt;@RestController&lt;br&gt;public class GreetingControllerV1 {&lt;br&gt;    @GetMapping("/api/v1/greeting")&lt;br&gt;    public String getGreetingV1() {&lt;br&gt;        return "Hello, World! - v1";&lt;br&gt;    }&lt;br&gt;}&lt;/pre&gt; |
+| **Defining a simple REST controller (Version 2):** &lt;br&gt; Create another controller to handle version 2 of the API. | &lt;pre&gt;@RestController&lt;br&gt;public class GreetingControllerV2 {&lt;br&gt;    @GetMapping("/api/v2/greeting")&lt;br&gt;    public String getGreetingV2() {&lt;br&gt;        return "Hello, Universe! - v2";&lt;br&gt;    }&lt;br&gt;}&lt;/pre&gt; |
+| **Running the Spring Boot application:** &lt;br&gt; Start the application using Maven. | &lt;pre&gt;mvn spring-boot:run&lt;/pre&gt; |
+| **Accessing API endpoints:** &lt;br&gt; Use a browser or a tool like `curl` to test the API. | &lt;pre&gt;http://localhost:8080/api/v1/greeting&lt;/pre&gt;&lt;br&gt;&lt;pre&gt;http://localhost:8080/api/v2/greeting&lt;/pre&gt; |
+
+::page{title="Sending and recieving data using REST API parameters"}
+
+| **Description** | **Example** |
+|---------------|------------|
+| **Sending data with a GET request:** &lt;br&gt; A GET request retrieves data and can include parameters in the URL. | &lt;pre&gt;@RestController&lt;br&gt;@RequestMapping("/api")&lt;br&gt;public class DataController {&lt;br&gt;    @GetMapping("/data")&lt;br&gt;    public String getData(@RequestParam(value = "name", defaultValue = "World") String name) {&lt;br&gt;        return "Hello, " + name + "!";&lt;br&gt;    }&lt;br&gt;}&lt;/pre&gt; |
+| **Sending data with a POST request:** &lt;br&gt; A POST request is used to create new resources. | &lt;pre&gt;@RestController&lt;br&gt;@RequestMapping("/api")&lt;br&gt;public class UserController {&lt;br&gt;    @PostMapping("/users")&lt;br&gt;    public String createUser(@RequestBody User user) {&lt;br&gt;        return "User created with name: " + user.getName();&lt;br&gt;    }&lt;br&gt;}&lt;/pre&gt; |
+| **Sending data with a PUT request:** &lt;br&gt; A PUT request updates an existing resource. | &lt;pre&gt;@RestController&lt;br&gt;@RequestMapping("/api")&lt;br&gt;public class ProductController {&lt;br&gt;    @PutMapping("/products/{id}")&lt;br&gt;    public String updateProduct(@PathVariable Long id, @RequestBody Product product) {&lt;br&gt;        return "Product with ID " + id + " updated to name: " + product.getName();&lt;br&gt;    }&lt;br&gt;}&lt;/pre&gt; |
+| **Sending data with a DELETE request:** &lt;br&gt; A DELETE request removes a resource by its ID. | &lt;pre&gt;@RestController&lt;br&gt;@RequestMapping("/api")&lt;br&gt;public class OrderController {&lt;br&gt;    @DeleteMapping("/orders/{id}")&lt;br&gt;    public String deleteOrder(@PathVariable Long id) {&lt;br&gt;        return "Order with ID " + id + " has been deleted.";&lt;br&gt;    }&lt;br&gt;}&lt;/pre&gt; |
+| **Cumulative example - Managing books:** &lt;br&gt; A simple API to manage a collection of books. | &lt;pre&gt;@RestController&lt;br&gt;@RequestMapping("/api")&lt;br&gt;public class BookController {&lt;br&gt;    private Map&lt;Long, Book&gt; bookRepository = new HashMap&lt;&gt;();&lt;br&gt;    @GetMapping("/books/{id}")&lt;br&gt;    public Book getBook(@PathVariable Long id) {&lt;br&gt;        return bookRepository.get(id);&lt;br&gt;    }&lt;br&gt;    @PostMapping("/books")&lt;br&gt;    public String addBook(@RequestBody Book book) {&lt;br&gt;        bookRepository.put(book.getId(), book);&lt;br&gt;        return "Book added with ID: " + book.getId();&lt;br&gt;    }&lt;br&gt;    @PutMapping("/books/{id}")&lt;br&gt;    public String updateBook(@PathVariable Long id, @RequestBody Book book) {&lt;br&gt;        if (!bookRepository.containsKey(id)) {&lt;br&gt;            return "Book not found!";&lt;br&gt;        }&lt;br&gt;        bookRepository.put(id, book);&lt;br&gt;        return "Book updated with ID: " + id;&lt;br&gt;    }&lt;br&gt;    @DeleteMapping("/books/{id}")&lt;br&gt;    public String deleteBook(@PathVariable Long id) {&lt;br&gt;        bookRepository.remove(id);&lt;br&gt;        return "Book deleted with ID: " + id;&lt;br&gt;    }&lt;br&gt;}&lt;/pre&gt; |
+| **Testing the API:** &lt;br&gt; Sample curl commands for sending data. | &lt;pre&gt;# GET request with query parameters&lt;br&gt;curl -X GET "http://localhost:8080/api/products?category=electronics&amp;sort=price"&lt;br&gt;&lt;br&gt;# POST request with JSON body&lt;br&gt;curl -X POST "http://localhost:8080/api/users" \ &lt;br&gt;     -H "Content-Type: application/json" \ &lt;br&gt;     -d '{"name": "John Doe", "email": "john.doe@example.com"}'&lt;/pre&gt; |
+
+## Author(s)
+Ramanujam Srinivasan
+Lavanya Thiruvali Sunderarajan
+
+
+
+&lt;!--## Changelog
+| Date | Version | Changed by | Change Description |
+|------|--------|--------|---------|
+| 2025-02-15 | 0.1 | Aishwarya Bhargav  | Template created |
+| 2025-03-10 | 0.2 | Pornima More | QC pass with edits |
+|   |   |   |   |--&gt;</textarea><div class="CodeMirror cm-s-default CodeMirror-wrap" translate="no" style="font-size: 13px; width: 502.667px; height: 584px; margin-top: 0px; display: none;"><div style="overflow: hidden; position: relative; width: 3px; height: 0px; top: 0px; left: 0px;"><textarea autocorrect="off" autocapitalize="off" spellcheck="false" disabled="" readonly="" tabindex="0" style="position: absolute; bottom: -1em; padding: 0px; width: 1000px; height: 1em; min-height: 1em; outline: none;"></textarea></div><div class="CodeMirror-vscrollbar" tabindex="-1" cm-not-content="true" style="bottom: 0px; display: block;"><div style="min-width: 1px; height: 46590px;"></div></div><div class="CodeMirror-hscrollbar" tabindex="-1" cm-not-content="true"><div style="height: 100%; min-height: 1px; width: 0px;"></div></div><div class="CodeMirror-scrollbar-filler" cm-not-content="true"></div><div class="CodeMirror-gutter-filler" cm-not-content="true"></div><div class="CodeMirror-scroll" tabindex="-1"><div class="CodeMirror-sizer" style="margin-left: 49px; margin-bottom: -7px; border-right-width: 43px; min-height: 5249px; padding-right: 7px; padding-bottom: 0px;"><div style="position: relative; top: 0px;"><div class="CodeMirror-lines" role="presentation"><div role="presentation" style="position: relative; outline: none;"><div class="CodeMirror-measure"><pre class="CodeMirror-line-like"><span>xxxxxxxxxx</span></pre><div class="CodeMirror-linenumber CodeMirror-gutter-elt"><div>68</div></div></div><div class="CodeMirror-measure"><pre class="CodeMirror-line" role="presentation"><span role="presentation" style="padding-right: 0.1px;">::page{title="Coding Cheat Sheet: Deepdive into Spring Boot"}</span></pre></div><div style="position: relative; z-index: 1;"></div><div class="CodeMirror-cursors"></div><div class="CodeMirror-code" role="presentation" style=""><div class="CodeMirror-activeline" style="position: relative;"><div class="CodeMirror-activeline-background CodeMirror-linebackground"></div><div class="CodeMirror-gutter-background CodeMirror-activeline-gutter" style="left: -49px; width: 49px;"></div><div class="CodeMirror-gutter-wrapper CodeMirror-activeline-gutter" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">1</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">::page{title="Coding Cheat Sheet: Deepdive into Spring Boot"}</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">2</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">3</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">img</span> <span class="cm-attribute">src</span>=<span class="cm-string">"</span><span class="cm-string cm-link">https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/7r8FQ_p5PK-y2MjZGh3k2Q/SKE.png</span><span class="cm-string">"</span> &nbsp;<span class="cm-attribute">width</span>=<span class="cm-string">"120"</span> <span class="cm-attribute">height</span>=<span class="cm-string">"60"</span><span class="cm-tag cm-bracket">&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">4</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">5</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">6</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">This reading provides a reference list of code you\'ll encounter as you learn and use the Spring framework in Java. Understanding these concepts will help you write and debug Java programs that utilize the Spring framework. Let\'s explore the following Java coding concepts:</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">7</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable-2">- Creating a Spring Boot application</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">8</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable-2">- Managing a Spring Boot application</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">9</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable-2">- REST API versioning</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">10</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable-2">- Sending and receiving data using REST API parameters</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">11</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">12</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">Keep this summary reading available as a reference as you progress through your course, and refer to this reading as you begin coding with Java after this course!</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">13</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">14</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">::page{title="Creating a Spring Boot application"}</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">15</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">16</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">Spring Boot simplifies Java application development by streamlining configuration and setup.</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">17</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">18</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| <span class="cm-strong">**Description**</span> | <span class="cm-strong">**Example**</span> |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">19</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">|---------------|------------|</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">20</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| <span class="cm-strong">**Creating a simple controller:**</span> <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> A controller handles web requests in Spring Boot. The <span class="cm-comment">`BookController`</span> class defines an endpoint that returns book information. | <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span>package com.example.bookfinder.controller;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>import org.springframework.web.bind.annotation.GetMapping;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>import org.springframework.web.bind.annotation.RestController;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>@RestController<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>public class BookController {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  @GetMapping("/book")<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  public String getBook() {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  return "Effective Java by Joshua Bloch";<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  }<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>}<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span> |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">21</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| <span class="cm-strong">**Using getters and setters:**</span> <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> In Java, getters and setters are used to access the private variables of a class. Let\'s create a simple <span class="cm-comment">`Book`</span> class with some properties. | <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span>package com.example.bookfinder.model;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>public class Book {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  private String title;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  private String author;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  public Book(String title, String author) {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  this.title = title;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  this.author = author;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  }<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  public String getTitle() {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  return title;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  }<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  public void setTitle(String title) {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  this.title = title;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  }<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  public String getAuthor() {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  return author;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  }<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  public void setAuthor(String author) {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  this.author = author;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  }<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>}<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span> |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">22</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| <span class="cm-strong">**Logging in Spring Boot:**</span> <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> Logging helps track application behavior. The <span class="cm-comment">`Logger`</span> is used to log messages in a Spring Boot application. Here, <span class="cm-comment">`LoggerFactory`</span> creates a logger for <span class="cm-comment">`BookController`</span>. | <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span>package com.example.bookfinder.controller;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>import org.slf4j.Logger;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>import org.slf4j.LoggerFactory;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>import org.springframework.web.bind.annotation.GetMapping;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>import org.springframework.web.bind.annotation.RestController;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>@RestController<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>public class BookController {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  private static final Logger logger = LoggerFactory.getLogger(BookController.class);<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  @GetMapping("/book")<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  public String getBook() {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  logger.info("getBook() method called");<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  return "Effective Java by Joshua Bloch";<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  }<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>}<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span> |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">23</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">24</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">::page{title="Managing a Spring Boot application"}</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">25</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">26</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| <span class="cm-strong">**Description**</span> | <span class="cm-strong">**Example**</span> |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">27</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">|---------------|------------|</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">28</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| <span class="cm-strong">**Using Maven:**</span> <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> Ensure your <span class="cm-comment">`pom.xml`</span> has the following configuration under the <span class="cm-comment">`&lt;build&gt;`</span> tag. | <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">build</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">plugins</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">plugin</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">groupId</span><span class="cm-tag cm-bracket">&gt;</span>org.springframework.boot<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">groupId</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">artifactId</span><span class="cm-tag cm-bracket">&gt;</span>spring-boot-maven-plugin<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">artifactId</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">plugin</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp;<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">plugins</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;&lt;/</span><span class="cm-tag">build</span><span class="cm-tag cm-bracket">&gt;&lt;/</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span> |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">29</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| <span class="cm-strong">**Running Maven package command:**</span> <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> This will create a JAR file in the <span class="cm-comment">`target`</span> directory. | <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span>mvn clean package<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span> |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">30</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| <span class="cm-strong">**Versioning in JAR**</span> <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> Specify the version in <span class="cm-comment">`pom.xml`</span> to track changes and updates. | <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">version</span><span class="cm-tag cm-bracket">&gt;</span>1.0.0-SNAPSHOT<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">version</span><span class="cm-tag cm-bracket">&gt;&lt;/</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span> |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">31</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| <span class="cm-strong">**Adding dependencies in Maven:**</span> <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> Add dependencies inside the <span class="cm-comment">`&lt;dependencies&gt;`</span> section of <span class="cm-comment">`pom.xml`</span>. | <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">dependencies</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">dependency</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">groupId</span><span class="cm-tag cm-bracket">&gt;</span>org.springframework.boot<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">groupId</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp; &nbsp;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">artifactId</span><span class="cm-tag cm-bracket">&gt;</span>spring-boot-starter-web<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">artifactId</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp;<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">dependency</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;&lt;/</span><span class="cm-tag">dependencies</span><span class="cm-tag cm-bracket">&gt;&lt;/</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span> |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">32</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| <span class="cm-strong">**Exception handling - Custom exception:**</span> <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> Define a custom exception class for better error handling. | <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span>public class CustomException extends RuntimeException {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  public CustomException(String message) {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  super(message);<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  }<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>}<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span> |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">33</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| <span class="cm-strong">**Exception handling - Using </span><span class="cm-strong cm-comment">`@ExceptionHandler`</span><span class="cm-strong">:**</span> <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> Handle exceptions at the controller level. | <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span>@RestController<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>public class MyController {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  @GetMapping("/example")<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  public String example() {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  throw new CustomException("This is a custom exception message.");<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  }<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  @ExceptionHandler(CustomException.class)<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  public ResponseEntity<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">String</span><span class="cm-tag cm-bracket">&gt;</span> handleCustomException(CustomException ex) {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  return new ResponseEntity<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag cm-bracket cm-error">&gt;</span>(ex.getMessage(), HttpStatus.BAD_REQUEST);<span class="cm-tag cm-bracket cm-error">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  }<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>}<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag cm-error">pre</span><span class="cm-tag cm-bracket cm-error">&gt;</span> |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">34</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| **Exception handling - Using `@ControllerAdvice`:** <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> Handle exceptions globally across all controllers. | <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span>@ControllerAdvice<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>public class GlobalExceptionHandler {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  @ExceptionHandler(CustomException.class)<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  public ResponseEntity<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">String</span><span class="cm-tag cm-bracket">&gt;</span> handleCustomException(CustomException ex) {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  return new ResponseEntity<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag cm-bracket cm-error">&gt;</span>(ex.getMessage(), HttpStatus.BAD_REQUEST);<span class="cm-tag cm-bracket cm-error">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  }<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  @ExceptionHandler(Exception.class)<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  public ResponseEntity<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">String</span><span class="cm-tag cm-bracket">&gt;</span> handleGeneralException(Exception ex) {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  return new ResponseEntity<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag cm-bracket cm-error">&gt;</span>("An error occurred: " + ex.getMessage(), HttpStatus.INTERNAL_SERVER_ERROR);<span class="cm-tag cm-bracket cm-error">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  }<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>}<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag cm-error">pre</span><span class="cm-tag cm-bracket cm-error">&gt;</span> |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">35</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| **Application properties in YAML:** <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> Convert application properties to YAML format. | <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span>server:<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>  port: 9090<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span> |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">36</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">37</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">::page{title="REST API versioning"}</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">38</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">39</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| **Description** | **Example** |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">40</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">|---------------|------------|</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">41</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| **Defining a simple REST controller (Version 1):** <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> Create a Spring Boot REST controller to handle API requests for version 1. | <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span>@RestController<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>public class GreetingControllerV1 {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  @GetMapping("/api/v1/greeting")<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  public String getGreetingV1() {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  return "Hello, World! - v1";<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  }<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>}<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span> |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">42</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| **Defining a simple REST controller (Version 2):** <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> Create another controller to handle version 2 of the API. | <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span>@RestController<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>public class GreetingControllerV2 {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  @GetMapping("/api/v2/greeting")<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  public String getGreetingV2() {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  return "Hello, Universe! - v2";<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  }<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>}<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span> |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">43</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| **Running the Spring Boot application:** <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> Start the application using Maven. | <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span>mvn spring-boot:run<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span> |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">44</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| **Accessing API endpoints:** <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> Use a browser or a tool like `curl` to test the API. | <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span><span class="cm-link">http://localhost:8080/api/v1/greeting</span><span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span><span class="cm-link">http://localhost:8080/api/v2/greeting</span><span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span> |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">45</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">46</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">::page{title="Sending and recieving data using REST API parameters"}</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">47</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">48</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| **Description** | **Example** |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">49</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">|---------------|------------|</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">50</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| **Sending data with a GET request:** <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> A GET request retrieves data and can include parameters in the URL. | <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span>@RestController<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>@RequestMapping("/api")<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>public class DataController {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  @GetMapping("/data")<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  public String getData(@RequestParam(value = "name", defaultValue = "World") String name) {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  return "Hello, " + name + "!";<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  }<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>}<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span> |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">51</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| **Sending data with a POST request:** <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> A POST request is used to create new resources. | <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span>@RestController<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>@RequestMapping("/api")<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>public class UserController {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  @PostMapping("/users")<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  public String createUser(@RequestBody User user) {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  return "User created with name: " + user.getName();<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  }<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>}<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span> |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">52</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| **Sending data with a PUT request:** <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> A PUT request updates an existing resource. | <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span>@RestController<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>@RequestMapping("/api")<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>public class ProductController {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  @PutMapping("/products/{id}")<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  public String updateProduct(@PathVariable Long id, @RequestBody Product product) {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  return "Product with ID " + id + " updated to name: " + product.getName();<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  }<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>}<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span> |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">53</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| **Sending data with a DELETE request:** <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> A DELETE request removes a resource by its ID. | <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span>@RestController<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>@RequestMapping("/api")<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>public class OrderController {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  @DeleteMapping("/orders/{id}")<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  public String deleteOrder(@PathVariable Long id) {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  return "Order with ID " + id + " has been deleted.";<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  }<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>}<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span> |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">54</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| **Cumulative example - Managing books:** <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> A simple API to manage a collection of books. | <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span>@RestController<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>@RequestMapping("/api")<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>public class BookController {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  private Map<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">Long,</span> <span class="cm-attribute">Book</span><span class="cm-tag cm-bracket">&gt;</span> bookRepository = new HashMap<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag cm-bracket cm-error">&gt;</span>();<span class="cm-tag cm-bracket cm-error">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  @GetMapping("/books/{id}")<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  public Book getBook(@PathVariable Long id) {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  return bookRepository.get(id);<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  }<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  @PostMapping("/books")<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  public String addBook(@RequestBody Book book) {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  bookRepository.put(book.getId(), book);<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  return "Book added with ID: " + book.getId();<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  }<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  @PutMapping("/books/{id}")<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  public String updateBook(@PathVariable Long id, @RequestBody Book book) {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  if (!bookRepository.containsKey(id)) {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  return "Book not found!";<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  }<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  bookRepository.put(id, book);<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  return "Book updated with ID: " + id;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  }<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  @DeleteMapping("/books/{id}")<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  public String deleteBook(@PathVariable Long id) {<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  bookRepository.remove(id);<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; &nbsp;  return "Book deleted with ID: " + id;<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp;  }<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>}<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag cm-error">pre</span><span class="cm-tag cm-bracket cm-error">&gt;</span> |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">55</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">| **Testing the API:** <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> Sample curl commands for sending data. | <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span># GET request with query parameters<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>curl -X GET "<span class="cm-link">http://localhost:8080/api/products?category=electronics</span><span class="cm-error cm-link">&amp;sort</span><span class="cm-link">=price</span>"<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span># POST request with JSON body<span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span>curl -X POST "<span class="cm-link">http://localhost:8080/api/users</span>" \ <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; -H "Content-Type: application/json" \ <span class="cm-tag cm-bracket">&lt;</span><span class="cm-tag">br</span><span class="cm-tag cm-bracket">&gt;</span> &nbsp; &nbsp; -d '{"name": "John Doe", "email": "john.doe@example.com"}'<span class="cm-tag cm-bracket">&lt;/</span><span class="cm-tag">pre</span><span class="cm-tag cm-bracket">&gt;</span> |</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">56</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">57</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">## Author(s)</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">58</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">Ramanujam Srinivasan</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">59</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">Lavanya Thiruvali Sunderarajan</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">60</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">61</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">62</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">63</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">&lt;!--## Changelog</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">64</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">| Date | Version | Changed by | Change Description |</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">65</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">|------|--------|--------|---------|</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">66</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">| 2025-02-15 | 0.1 | Aishwarya Bhargav  | Template created |</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">67</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">| 2025-03-10 | 0.2 | Pornima More | QC pass with edits |</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -49px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">68</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">| &nbsp; | &nbsp; | &nbsp; | &nbsp; |--&gt;</span></span></pre></div></div></div></div></div></div><div style="position: absolute; height: 43px; width: 1px; border-bottom: 0px solid transparent; top: 5249px;"></div><div class="CodeMirror-gutters" style="height: 5292px; left: 0px;"><div class="CodeMirror-gutter CodeMirror-linenumbers" style="width: 29px;"></div><div class="CodeMirror-gutter CodeMirror-foldgutter"></div></div></div></div>
+    
+
+<div class="editormd-preview editormd-preview-theme-default" style="background: rgb(255, 255, 255); top: 0px; width: 502px; height: 584px;"><div class="md-header" style="z-index:2;"><div class="toolbar"><button class="toc tool-icon" title="Table of Contents" style="">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6" width="24">
+    <path d="M5.625 3.75a2.625 2.625 0 1 0 0 5.25h12.75a2.625 2.625 0 0 0 0-5.25H5.625ZM3.75 11.25a.75.75 0 0 0 0 1.5h16.5a.75.75 0 0 0 0-1.5H3.75ZM3 15.75a.75.75 0 0 1 .75-.75h16.5a.75.75 0 0 1 0 1.5H3.75a.75.75 0 0 1-.75-.75ZM3.75 18.75a.75.75 0 0 0 0 1.5h16.5a.75.75 0 0 0 0-1.5H3.75Z"></path>
+</svg></button>
+        <div class="tools">
+                        <div class="translation-container">
+                            <button id="translations" class="tool-icon" aria-label="Translations" title="Change Language">
+                                
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6" width="24">
+    <path fill-rule="evenodd" d="M9 2.25a.75.75 0 0 1 .75.75v1.506a49.384 49.384 0 0 1 5.343.371.75.75 0 1 1-.186 1.489c-.66-.083-1.323-.151-1.99-.206a18.67 18.67 0 0 1-2.97 6.323c.318.384.65.753 1 1.107a.75.75 0 0 1-1.07 1.052A18.902 18.902 0 0 1 9 13.687a18.823 18.823 0 0 1-5.656 4.482.75.75 0 0 1-.688-1.333 17.323 17.323 0 0 0 5.396-4.353A18.72 18.72 0 0 1 5.89 8.598a.75.75 0 0 1 1.388-.568A17.21 17.21 0 0 0 9 11.224a17.168 17.168 0 0 0 2.391-5.165 48.04 48.04 0 0 0-8.298.307.75.75 0 0 1-.186-1.489 49.159 49.159 0 0 1 5.343-.371V3A.75.75 0 0 1 9 2.25ZM15.75 9a.75.75 0 0 1 .68.433l5.25 11.25a.75.75 0 1 1-1.36.634l-1.198-2.567h-6.744l-1.198 2.567a.75.75 0 0 1-1.36-.634l5.25-11.25A.75.75 0 0 1 15.75 9Zm-2.672 8.25h5.344l-2.672-5.726-2.672 5.726Z" clip-rule="evenodd"></path>
+</svg>
+                            </button>
+                            <div id="translations-dropdown" class="translations-selected-dropdown hidden z-3" name="translation-dropdown">
+                            
+                        <div class="disclaimer">
+                            <span>*Translations are machine generated <strong>(BETA)</strong></span>
+                        </div>
+                    
+                            <button type="button" class="dropdown-translation-item-block" data-lang="EN" onclick="setTranslationContent(&#39;EN&#39;)">
+                                <span>English [Original]</span>
+                                
+                            <span class="checkmark"></span></button>
+                        
+                            <button type="button" class="dropdown-translation-item-block" data-lang="ID" onclick="setTranslationContent(&#39;ID&#39;)">
+                                <span>Bahasa Indonesia </span>
+                                
+                            </button>
+                        
+                            <button type="button" class="dropdown-translation-item-block" data-lang="DE" onclick="setTranslationContent(&#39;DE&#39;)">
+                                <span>Deutsch </span>
+                                
+                            </button>
+                        
+                            <button type="button" class="dropdown-translation-item-block" data-lang="ES" onclick="setTranslationContent(&#39;ES&#39;)">
+                                <span>Español </span>
+                                
+                            </button>
+                        
+                            <button type="button" class="dropdown-translation-item-block" data-lang="FR" onclick="setTranslationContent(&#39;FR&#39;)">
+                                <span>Français </span>
+                                
+                            </button>
+                        
+                            <button type="button" class="dropdown-translation-item-block" data-lang="IT" onclick="setTranslationContent(&#39;IT&#39;)">
+                                <span>Italiano </span>
+                                
+                            </button>
+                        
+                            <button type="button" class="dropdown-translation-item-block" data-lang="HU" onclick="setTranslationContent(&#39;HU&#39;)">
+                                <span>Magyar </span>
+                                
+                            </button>
+                        
+                            <button type="button" class="dropdown-translation-item-block" data-lang="NL" onclick="setTranslationContent(&#39;NL&#39;)">
+                                <span>Nederlands </span>
+                                
+                            </button>
+                        
+                            <button type="button" class="dropdown-translation-item-block" data-lang="PL" onclick="setTranslationContent(&#39;PL&#39;)">
+                                <span>Polski </span>
+                                
+                            </button>
+                        
+                            <button type="button" class="dropdown-translation-item-block" data-lang="PT" onclick="setTranslationContent(&#39;PT&#39;)">
+                                <span>Português </span>
+                                
+                            </button>
+                        
+                            <button type="button" class="dropdown-translation-item-block" data-lang="SV" onclick="setTranslationContent(&#39;SV&#39;)">
+                                <span>Svenska </span>
+                                
+                            </button>
+                        
+                            <button type="button" class="dropdown-translation-item-block" data-lang="TR" onclick="setTranslationContent(&#39;TR&#39;)">
+                                <span>Türkçe </span>
+                                
+                            </button>
+                        
+                            <button type="button" class="dropdown-translation-item-block" data-lang="EL" onclick="setTranslationContent(&#39;EL&#39;)">
+                                <span>Ελληνικά </span>
+                                
+                            </button>
+                        
+                            <button type="button" class="dropdown-translation-item-block" data-lang="KK" onclick="setTranslationContent(&#39;KK&#39;)">
+                                <span>Қазақ тілі </span>
+                                
+                            </button>
+                        
+                            <button type="button" class="dropdown-translation-item-block" data-lang="RU" onclick="setTranslationContent(&#39;RU&#39;)">
+                                <span>Русский </span>
+                                
+                            </button>
+                        
+                            <button type="button" class="dropdown-translation-item-block" data-lang="UK" onclick="setTranslationContent(&#39;UK&#39;)">
+                                <span>Українська </span>
+                                
+                            </button>
+                        
+                            <button type="button" class="dropdown-translation-item-block" data-lang="AR" onclick="setTranslationContent(&#39;AR&#39;)">
+                                <span>العربية </span>
+                                
+                            </button>
+                        
+                            <button type="button" class="dropdown-translation-item-block" data-lang="HI" onclick="setTranslationContent(&#39;HI&#39;)">
+                                <span>हिन्दी </span>
+                                
+                            </button>
+                        
+                            <button type="button" class="dropdown-translation-item-block" data-lang="TH" onclick="setTranslationContent(&#39;TH&#39;)">
+                                <span>ไทย </span>
+                                
+                            </button>
+                        
+                            <button type="button" class="dropdown-translation-item-block" data-lang="KO" onclick="setTranslationContent(&#39;KO&#39;)">
+                                <span>한국어 </span>
+                                
+                            </button>
+                        
+                            <button type="button" class="dropdown-translation-item-block" data-lang="ZH" onclick="setTranslationContent(&#39;ZH&#39;)">
+                                <span>中文 </span>
+                                
+                            </button>
+                        
+                            <button type="button" class="dropdown-translation-item-block" data-lang="JA" onclick="setTranslationContent(&#39;JA&#39;)">
+                                <span>日本語 </span>
+                                
+                            </button>
+                        </div>
+                        </div>
+                    
+            
+            <button class="tool-icon" id="print" title="Print instructions">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6" width="24">
+    <path fill-rule="evenodd" d="M7.875 1.5C6.839 1.5 6 2.34 6 3.375v2.99c-.426.053-.851.11-1.274.174-1.454.218-2.476 1.483-2.476 2.917v6.294a3 3 0 0 0 3 3h.27l-.155 1.705A1.875 1.875 0 0 0 7.232 22.5h9.536a1.875 1.875 0 0 0 1.867-2.045l-.155-1.705h.27a3 3 0 0 0 3-3V9.456c0-1.434-1.022-2.7-2.476-2.917A48.716 48.716 0 0 0 18 6.366V3.375c0-1.036-.84-1.875-1.875-1.875h-8.25ZM16.5 6.205v-2.83A.375.375 0 0 0 16.125 3h-8.25a.375.375 0 0 0-.375.375v2.83a49.353 49.353 0 0 1 9 0Zm-.217 8.265c.178.018.317.16.333.337l.526 5.784a.375.375 0 0 1-.374.409H7.232a.375.375 0 0 1-.374-.409l.526-5.784a.373.373 0 0 1 .333-.337 41.741 41.741 0 0 1 8.566 0Zm.967-3.97a.75.75 0 0 1 .75-.75h.008a.75.75 0 0 1 .75.75v.008a.75.75 0 0 1-.75.75H18a.75.75 0 0 1-.75-.75V10.5ZM15 9.75a.75.75 0 0 0-.75.75v.008c0 .414.336.75.75.75h.008a.75.75 0 0 0 .75-.75V10.5a.75.75 0 0 0-.75-.75H15Z" clip-rule="evenodd"></path>
+</svg></button>
+            <button class="tool-icon" id="font-up" title="Increase font size">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6" width="24">
+    <path fill-rule="evenodd" d="M5.625 1.5H9a3.75 3.75 0 0 1 3.75 3.75v1.875c0 1.036.84 1.875 1.875 1.875H16.5a3.75 3.75 0 0 1 3.75 3.75v7.875c0 1.035-.84 1.875-1.875 1.875H5.625a1.875 1.875 0 0 1-1.875-1.875V3.375c0-1.036.84-1.875 1.875-1.875ZM12.75 12a.75.75 0 0 0-1.5 0v2.25H9a.75.75 0 0 0 0 1.5h2.25V18a.75.75 0 0 0 1.5 0v-2.25H15a.75.75 0 0 0 0-1.5h-2.25V12Z" clip-rule="evenodd"></path>
+    <path d="M14.25 5.25a5.23 5.23 0 0 0-1.279-3.434 9.768 9.768 0 0 1 6.963 6.963A5.23 5.23 0 0 0 16.5 7.5h-1.875a.375.375 0 0 1-.375-.375V5.25Z"></path>
+</svg></button>
+            <button class="tool-icon" id="font-down" title="Decrease font size">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6" width="24">
+    <path fill-rule="evenodd" d="M5.625 1.5H9a3.75 3.75 0 0 1 3.75 3.75v1.875c0 1.036.84 1.875 1.875 1.875H16.5a3.75 3.75 0 0 1 3.75 3.75v7.875c0 1.035-.84 1.875-1.875 1.875H5.625a1.875 1.875 0 0 1-1.875-1.875V3.375c0-1.036.84-1.875 1.875-1.875ZM9.75 14.25a.75.75 0 0 0 0 1.5H15a.75.75 0 0 0 0-1.5H9.75Z" clip-rule="evenodd"></path>
+    <path d="M14.25 5.25a5.23 5.23 0 0 0-1.279-3.434 9.768 9.768 0 0 1 6.963 6.963A5.23 5.23 0 0 0 16.5 7.5h-1.875a.375.375 0 0 1-.375-.375V5.25Z"></path>
+</svg></button>
+        </div>
+    </div>         <nav class="instruction-progress-bar" aria-label="pagination">             <div class="instruction-progress-fill" style="width: 98.8021px;"></div>             <ul class="pagination"><li class="page-item active"></li><li class="page-divider" style="background-color: rgb(255, 255, 255);"></li><li class="page-item"></li><li class="page-divider" style="background-color: rgb(255, 255, 255);"></li><li class="page-item"></li><li class="page-divider" style="background-color: rgb(255, 255, 255);"></li><li class="page-item"></li><li class="page-divider" style="background-color: rgb(255, 255, 255);"></li><li class="page-item"></li><li class="page-divider" style="background-color: rgb(255, 255, 255);"></li></ul>         </nav></div><div class="table-of-contents"><button class="chapter active"><span class="chapter-num">1</span><span class="chapter-title">Coding Cheat Sheet: Deepdive into Spring Boot</span></button><button class="chapter"><span class="chapter-num">2</span><span class="chapter-title">Creating a Spring Boot application</span></button><button class="chapter"><span class="chapter-num">3</span><span class="chapter-title">Managing a Spring Boot application</span></button><button class="chapter"><span class="chapter-num">4</span><span class="chapter-title">REST API versioning</span></button><button class="chapter"><span class="chapter-num">5</span><span class="chapter-title">Sending and recieving data using REST API parameters</span></button></div><div class="sticky-header" style="z-index: 1; padding-top: 0px; padding-bottom: 0px; height: auto;"></div><div class="markdown-body editormd-preview-container editormd-preview-active" previewcontainer="true" style="height: 100%;"><div class="pages"><div class="page" id="page-1" style="display: block;"><h1 class="pageTitle">Coding Cheat Sheet: Deepdive into Spring Boot</h1>
+<img src="./CheatCode for De[[dive into S[ringBoot_files/SKE.png" width="120" height="60">
+
+
+<p>This reading provides a reference list of code you'll encounter as you learn and use the Spring framework in Java. Understanding these concepts will help you write and debug Java programs that utilize the Spring framework. Let's explore the following Java coding concepts:</p>
+<ul>
+<li>Creating a Spring Boot application</li><li>Managing a Spring Boot application</li><li>REST API versioning</li><li>Sending and receiving data using REST API parameters</li></ul>
+<p>Keep this summary reading available as a reference as you progress through your course, and refer to this reading as you begin coding with Java after this course!</p>
+<div class="page-footer"><button class="hidden"></button><button class="next"></button></div></div><div class="page" id="page-2" style="display: none;"><h1 class="pageTitle">Creating a Spring Boot application</h1>
+<p>Spring Boot simplifies Java application development by streamlining configuration and setup.</p>
+<table>
+<thead>
+<tr>
+<th><strong>Description</strong></th>
+<th><strong>Example</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Creating a simple controller:</strong> <br> A controller handles web requests in Spring Boot. The <code>BookController</code> class defines an endpoint that returns book information.</td>
+<td><pre class="prettyprint linenums prettyprinted" style=""><ol class="formatted-line-numbers"><li>1</li></ol><ol class="linenums"><li class="L0"><span class="kwd">package</span><span class="pln"> com</span><span class="pun">.</span><span class="pln">example</span><span class="pun">.</span><span class="pln">bookfinder</span><span class="pun">.</span><span class="pln">controller</span><span class="pun">;</span><br><br><span class="kwd">import</span><span class="pln"> org</span><span class="pun">.</span><span class="pln">springframework</span><span class="pun">.</span><span class="pln">web</span><span class="pun">.</span><span class="pln">bind</span><span class="pun">.</span><span class="pln">annotation</span><span class="pun">.</span><span class="typ">GetMapping</span><span class="pun">;</span><br><span class="kwd">import</span><span class="pln"> org</span><span class="pun">.</span><span class="pln">springframework</span><span class="pun">.</span><span class="pln">web</span><span class="pun">.</span><span class="pln">bind</span><span class="pun">.</span><span class="pln">annotation</span><span class="pun">.</span><span class="typ">RestController</span><span class="pun">;</span><br><br><span class="lit">@RestController</span><br><span class="kwd">public</span><span class="pln"> </span><span class="kwd">class</span><span class="pln"> </span><span class="typ">BookController</span><span class="pln"> </span><span class="pun">{</span><br><br><span class="pln">    </span><span class="lit">@GetMapping</span><span class="pun">(</span><span class="str">"/book"</span><span class="pun">)</span><br><span class="pln">    </span><span class="kwd">public</span><span class="pln"> </span><span class="typ">String</span><span class="pln"> getBook</span><span class="pun">()</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">        </span><span class="kwd">return</span><span class="pln"> </span><span class="str">"Effective Java by Joshua Bloch"</span><span class="pun">;</span><br><span class="pln">    </span><span class="pun">}</span><br><span class="pun">}</span></li></ol>
+          <div class="code-block-actions z-0 single-line">
+            <button title="Copy" class="action-code-block copy-code-block">
+              <i class="fa fa-copy" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-copy-0">Copied!</span>
+            </button>
+            <button title="Toggle Wrap" class="action-code-block wrap-code-block">
+              <i class="fa fa-align-left" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-wrap-0">Wrap Toggled!</span>
+            </button>
+            
+            
+          </div>
+        </pre></td>
+</tr>
+<tr>
+<td><strong>Using getters and setters:</strong> <br> In Java, getters and setters are used to access the private variables of a class. Let's create a simple <code>Book</code> class with some properties.</td>
+<td><pre class="prettyprint linenums prettyprinted" style=""><ol class="formatted-line-numbers"><li>1</li></ol><ol class="linenums"><li class="L0"><span class="kwd">package</span><span class="pln"> com</span><span class="pun">.</span><span class="pln">example</span><span class="pun">.</span><span class="pln">bookfinder</span><span class="pun">.</span><span class="pln">model</span><span class="pun">;</span><br><br><span class="kwd">public</span><span class="pln"> </span><span class="kwd">class</span><span class="pln"> </span><span class="typ">Book</span><span class="pln"> </span><span class="pun">{</span><br><br><span class="pln">    </span><span class="kwd">private</span><span class="pln"> </span><span class="typ">String</span><span class="pln"> title</span><span class="pun">;</span><br><span class="pln">    </span><span class="kwd">private</span><span class="pln"> </span><span class="typ">String</span><span class="pln"> author</span><span class="pun">;</span><br><br><span class="pln">    </span><span class="kwd">public</span><span class="pln"> </span><span class="typ">Book</span><span class="pun">(</span><span class="typ">String</span><span class="pln"> title</span><span class="pun">,</span><span class="pln"> </span><span class="typ">String</span><span class="pln"> author</span><span class="pun">)</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">        </span><span class="kwd">this</span><span class="pun">.</span><span class="pln">title </span><span class="pun">=</span><span class="pln"> title</span><span class="pun">;</span><br><span class="pln">        </span><span class="kwd">this</span><span class="pun">.</span><span class="pln">author </span><span class="pun">=</span><span class="pln"> author</span><span class="pun">;</span><br><span class="pln">    </span><span class="pun">}</span><br><br><span class="pln">    </span><span class="kwd">public</span><span class="pln"> </span><span class="typ">String</span><span class="pln"> getTitle</span><span class="pun">()</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">        </span><span class="kwd">return</span><span class="pln"> title</span><span class="pun">;</span><br><span class="pln">    </span><span class="pun">}</span><br><br><span class="pln">    </span><span class="kwd">public</span><span class="pln"> </span><span class="kwd">void</span><span class="pln"> setTitle</span><span class="pun">(</span><span class="typ">String</span><span class="pln"> title</span><span class="pun">)</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">        </span><span class="kwd">this</span><span class="pun">.</span><span class="pln">title </span><span class="pun">=</span><span class="pln"> title</span><span class="pun">;</span><br><span class="pln">    </span><span class="pun">}</span><br><br><span class="pln">    </span><span class="kwd">public</span><span class="pln"> </span><span class="typ">String</span><span class="pln"> getAuthor</span><span class="pun">()</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">        </span><span class="kwd">return</span><span class="pln"> author</span><span class="pun">;</span><br><span class="pln">    </span><span class="pun">}</span><br><br><span class="pln">    </span><span class="kwd">public</span><span class="pln"> </span><span class="kwd">void</span><span class="pln"> setAuthor</span><span class="pun">(</span><span class="typ">String</span><span class="pln"> author</span><span class="pun">)</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">        </span><span class="kwd">this</span><span class="pun">.</span><span class="pln">author </span><span class="pun">=</span><span class="pln"> author</span><span class="pun">;</span><br><span class="pln">    </span><span class="pun">}</span><br><span class="pun">}</span></li></ol>
+          <div class="code-block-actions z-0 single-line">
+            <button title="Copy" class="action-code-block copy-code-block">
+              <i class="fa fa-copy" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-copy-1">Copied!</span>
+            </button>
+            <button title="Toggle Wrap" class="action-code-block wrap-code-block">
+              <i class="fa fa-align-left" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-wrap-1">Wrap Toggled!</span>
+            </button>
+            
+            
+          </div>
+        </pre></td>
+</tr>
+<tr>
+<td><strong>Logging in Spring Boot:</strong> <br> Logging helps track application behavior. The <code>Logger</code> is used to log messages in a Spring Boot application. Here, <code>LoggerFactory</code> creates a logger for <code>BookController</code>.</td>
+<td><pre class="prettyprint linenums prettyprinted" style=""><ol class="formatted-line-numbers"><li>1</li></ol><ol class="linenums"><li class="L0"><span class="kwd">package</span><span class="pln"> com</span><span class="pun">.</span><span class="pln">example</span><span class="pun">.</span><span class="pln">bookfinder</span><span class="pun">.</span><span class="pln">controller</span><span class="pun">;</span><br><br><span class="kwd">import</span><span class="pln"> org</span><span class="pun">.</span><span class="pln">slf4j</span><span class="pun">.</span><span class="typ">Logger</span><span class="pun">;</span><br><span class="kwd">import</span><span class="pln"> org</span><span class="pun">.</span><span class="pln">slf4j</span><span class="pun">.</span><span class="typ">LoggerFactory</span><span class="pun">;</span><br><span class="kwd">import</span><span class="pln"> org</span><span class="pun">.</span><span class="pln">springframework</span><span class="pun">.</span><span class="pln">web</span><span class="pun">.</span><span class="pln">bind</span><span class="pun">.</span><span class="pln">annotation</span><span class="pun">.</span><span class="typ">GetMapping</span><span class="pun">;</span><br><span class="kwd">import</span><span class="pln"> org</span><span class="pun">.</span><span class="pln">springframework</span><span class="pun">.</span><span class="pln">web</span><span class="pun">.</span><span class="pln">bind</span><span class="pun">.</span><span class="pln">annotation</span><span class="pun">.</span><span class="typ">RestController</span><span class="pun">;</span><br><br><span class="lit">@RestController</span><br><span class="kwd">public</span><span class="pln"> </span><span class="kwd">class</span><span class="pln"> </span><span class="typ">BookController</span><span class="pln"> </span><span class="pun">{</span><br><br><span class="pln">    </span><span class="kwd">private</span><span class="pln"> </span><span class="kwd">static</span><span class="pln"> </span><span class="kwd">final</span><span class="pln"> </span><span class="typ">Logger</span><span class="pln"> logger </span><span class="pun">=</span><span class="pln"> </span><span class="typ">LoggerFactory</span><span class="pun">.</span><span class="pln">getLogger</span><span class="pun">(</span><span class="typ">BookController</span><span class="pun">.</span><span class="kwd">class</span><span class="pun">);</span><br><br><span class="pln">    </span><span class="lit">@GetMapping</span><span class="pun">(</span><span class="str">"/book"</span><span class="pun">)</span><br><span class="pln">    </span><span class="kwd">public</span><span class="pln"> </span><span class="typ">String</span><span class="pln"> getBook</span><span class="pun">()</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">        logger</span><span class="pun">.</span><span class="pln">info</span><span class="pun">(</span><span class="str">"getBook() method called"</span><span class="pun">);</span><br><span class="pln">        </span><span class="kwd">return</span><span class="pln"> </span><span class="str">"Effective Java by Joshua Bloch"</span><span class="pun">;</span><br><span class="pln">    </span><span class="pun">}</span><br><span class="pun">}</span></li></ol>
+          <div class="code-block-actions z-0 single-line">
+            <button title="Copy" class="action-code-block copy-code-block">
+              <i class="fa fa-copy" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-copy-2">Copied!</span>
+            </button>
+            <button title="Toggle Wrap" class="action-code-block wrap-code-block">
+              <i class="fa fa-align-left" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-wrap-2">Wrap Toggled!</span>
+            </button>
+            
+            
+          </div>
+        </pre></td>
+</tr>
+</tbody></table>
+<div class="page-footer"><button class="previous"></button><button class="next"></button></div></div><div class="page" id="page-3" style="display: none;"><h1 class="pageTitle">Managing a Spring Boot application</h1>
+<table>
+<thead>
+<tr>
+<th><strong>Description</strong></th>
+<th><strong>Example</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Using Maven:</strong> <br> Ensure your <code>pom.xml</code> has the following configuration under the <code>&lt;build&gt;</code> tag.</td>
+<td><pre class="prettyprint linenums prettyprinted" style=""><ol class="formatted-line-numbers"><li>1</li></ol><ol class="linenums"><li class="L0"><span class="tag">&lt;build&gt;</span><br><span class="pln">    </span><span class="tag">&lt;plugins&gt;</span><br><span class="pln">        </span><span class="tag">&lt;plugin&gt;</span><br><span class="pln">            </span><span class="tag">&lt;groupId&gt;</span><span class="pln">org.springframework.boot</span><span class="tag">&lt;/groupId&gt;</span><br><span class="pln">            </span><span class="tag">&lt;artifactId&gt;</span><span class="pln">spring-boot-maven-plugin</span><span class="tag">&lt;/artifactId&gt;</span><br><span class="pln">        </span><span class="tag">&lt;/plugin&gt;</span><br><span class="pln">    </span><span class="tag">&lt;/plugins&gt;</span><br><span class="tag">&lt;/build&gt;</span></li></ol>
+          <div class="code-block-actions z-0 single-line">
+            <button title="Copy" class="action-code-block copy-code-block">
+              <i class="fa fa-copy" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-copy-3">Copied!</span>
+            </button>
+            <button title="Toggle Wrap" class="action-code-block wrap-code-block">
+              <i class="fa fa-align-left" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-wrap-3">Wrap Toggled!</span>
+            </button>
+            
+            
+          </div>
+        </pre></td>
+</tr>
+<tr>
+<td><strong>Running Maven package command:</strong> <br> This will create a JAR file in the <code>target</code> directory.</td>
+<td><pre class="prettyprint linenums prettyprinted" style=""><ol class="formatted-line-numbers"><li>1</li></ol><ol class="linenums"><li class="L0"><span class="pln">mvn clean </span><span class="kwd">package</span></li></ol>
+          <div class="code-block-actions z-0 single-line">
+            <button title="Copy" class="action-code-block copy-code-block">
+              <i class="fa fa-copy" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-copy-4">Copied!</span>
+            </button>
+            <button title="Toggle Wrap" class="action-code-block wrap-code-block">
+              <i class="fa fa-align-left" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-wrap-4">Wrap Toggled!</span>
+            </button>
+            
+            
+          </div>
+        </pre></td>
+</tr>
+<tr>
+<td><strong>Versioning in JAR</strong> <br> Specify the version in <code>pom.xml</code> to track changes and updates.</td>
+<td><pre class="prettyprint linenums prettyprinted" style=""><ol class="formatted-line-numbers"><li>1</li></ol><ol class="linenums"><li class="L0"><span class="tag">&lt;version&gt;</span><span class="pln">1.0.0-SNAPSHOT</span><span class="tag">&lt;/version&gt;</span></li></ol>
+          <div class="code-block-actions z-0 single-line">
+            <button title="Copy" class="action-code-block copy-code-block">
+              <i class="fa fa-copy" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-copy-5">Copied!</span>
+            </button>
+            <button title="Toggle Wrap" class="action-code-block wrap-code-block">
+              <i class="fa fa-align-left" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-wrap-5">Wrap Toggled!</span>
+            </button>
+            
+            
+          </div>
+        </pre></td>
+</tr>
+<tr>
+<td><strong>Adding dependencies in Maven:</strong> <br> Add dependencies inside the <code>&lt;dependencies&gt;</code> section of <code>pom.xml</code>.</td>
+<td><pre class="prettyprint linenums prettyprinted" style=""><ol class="formatted-line-numbers"><li>1</li></ol><ol class="linenums"><li class="L0"><span class="tag">&lt;dependencies&gt;</span><br><span class="pln">    </span><span class="tag">&lt;dependency&gt;</span><br><span class="pln">        </span><span class="tag">&lt;groupId&gt;</span><span class="pln">org.springframework.boot</span><span class="tag">&lt;/groupId&gt;</span><br><span class="pln">        </span><span class="tag">&lt;artifactId&gt;</span><span class="pln">spring-boot-starter-web</span><span class="tag">&lt;/artifactId&gt;</span><br><span class="pln">    </span><span class="tag">&lt;/dependency&gt;</span><br><span class="tag">&lt;/dependencies&gt;</span></li></ol>
+          <div class="code-block-actions z-0 single-line">
+            <button title="Copy" class="action-code-block copy-code-block">
+              <i class="fa fa-copy" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-copy-6">Copied!</span>
+            </button>
+            <button title="Toggle Wrap" class="action-code-block wrap-code-block">
+              <i class="fa fa-align-left" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-wrap-6">Wrap Toggled!</span>
+            </button>
+            
+            
+          </div>
+        </pre></td>
+</tr>
+<tr>
+<td><strong>Exception handling - Custom exception:</strong> <br> Define a custom exception class for better error handling.</td>
+<td><pre class="prettyprint linenums prettyprinted" style=""><ol class="formatted-line-numbers"><li>1</li></ol><ol class="linenums"><li class="L0"><span class="kwd">public</span><span class="pln"> </span><span class="kwd">class</span><span class="pln"> </span><span class="typ">CustomException</span><span class="pln"> </span><span class="kwd">extends</span><span class="pln"> </span><span class="typ">RuntimeException</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">    </span><span class="kwd">public</span><span class="pln"> </span><span class="typ">CustomException</span><span class="pun">(</span><span class="typ">String</span><span class="pln"> message</span><span class="pun">)</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">        </span><span class="kwd">super</span><span class="pun">(</span><span class="pln">message</span><span class="pun">);</span><br><span class="pln">    </span><span class="pun">}</span><br><span class="pun">}</span></li></ol>
+          <div class="code-block-actions z-0 single-line">
+            <button title="Copy" class="action-code-block copy-code-block">
+              <i class="fa fa-copy" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-copy-7">Copied!</span>
+            </button>
+            <button title="Toggle Wrap" class="action-code-block wrap-code-block">
+              <i class="fa fa-align-left" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-wrap-7">Wrap Toggled!</span>
+            </button>
+            
+            
+          </div>
+        </pre></td>
+</tr>
+<tr>
+<td><strong>Exception handling - Using <code>@ExceptionHandler</code>:</strong> <br> Handle exceptions at the controller level.</td>
+<td><pre class="prettyprint linenums prettyprinted" style=""><ol class="formatted-line-numbers"><li>1</li></ol><ol class="linenums"><li class="L0"><span class="lit">@RestController</span><br><span class="kwd">public</span><span class="pln"> </span><span class="kwd">class</span><span class="pln"> </span><span class="typ">MyController</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">    </span><span class="lit">@GetMapping</span><span class="pun">(</span><span class="str">"/example"</span><span class="pun">)</span><br><span class="pln">    </span><span class="kwd">public</span><span class="pln"> </span><span class="typ">String</span><span class="pln"> example</span><span class="pun">()</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">        </span><span class="kwd">throw</span><span class="pln"> </span><span class="kwd">new</span><span class="pln"> </span><span class="typ">CustomException</span><span class="pun">(</span><span class="str">"This is a custom exception message."</span><span class="pun">);</span><br><span class="pln">    </span><span class="pun">}</span><br><br><span class="pln">    </span><span class="lit">@ExceptionHandler</span><span class="pun">(</span><span class="typ">CustomException</span><span class="pun">.</span><span class="kwd">class</span><span class="pun">)</span><br><span class="pln">    </span><span class="kwd">public</span><span class="pln"> </span><span class="typ">ResponseEntity</span><span class="pun">&lt;</span><span class="typ">String</span><span class="pun">&gt;</span><span class="pln"> handleCustomException</span><span class="pun">(</span><span class="typ">CustomException</span><span class="pln"> ex</span><span class="pun">)</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">        </span><span class="kwd">return</span><span class="pln"> </span><span class="kwd">new</span><span class="pln"> </span><span class="typ">ResponseEntity</span><span class="pun">&lt;&gt;(</span><span class="pln">ex</span><span class="pun">.</span><span class="pln">getMessage</span><span class="pun">(),</span><span class="pln"> </span><span class="typ">HttpStatus</span><span class="pun">.</span><span class="pln">BAD_REQUEST</span><span class="pun">);</span><br><span class="pln">    </span><span class="pun">}</span><br><span class="pun">}</span></li></ol>
+          <div class="code-block-actions z-0 single-line">
+            <button title="Copy" class="action-code-block copy-code-block">
+              <i class="fa fa-copy" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-copy-8">Copied!</span>
+            </button>
+            <button title="Toggle Wrap" class="action-code-block wrap-code-block">
+              <i class="fa fa-align-left" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-wrap-8">Wrap Toggled!</span>
+            </button>
+            
+            
+          </div>
+        </pre></td>
+</tr>
+<tr>
+<td><strong>Exception handling - Using <code>@ControllerAdvice</code>:</strong> <br> Handle exceptions globally across all controllers.</td>
+<td><pre class="prettyprint linenums prettyprinted" style=""><ol class="formatted-line-numbers"><li>1</li></ol><ol class="linenums"><li class="L0"><span class="lit">@ControllerAdvice</span><br><span class="kwd">public</span><span class="pln"> </span><span class="kwd">class</span><span class="pln"> </span><span class="typ">GlobalExceptionHandler</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">    </span><span class="lit">@ExceptionHandler</span><span class="pun">(</span><span class="typ">CustomException</span><span class="pun">.</span><span class="kwd">class</span><span class="pun">)</span><br><span class="pln">    </span><span class="kwd">public</span><span class="pln"> </span><span class="typ">ResponseEntity</span><span class="pun">&lt;</span><span class="typ">String</span><span class="pun">&gt;</span><span class="pln"> handleCustomException</span><span class="pun">(</span><span class="typ">CustomException</span><span class="pln"> ex</span><span class="pun">)</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">        </span><span class="kwd">return</span><span class="pln"> </span><span class="kwd">new</span><span class="pln"> </span><span class="typ">ResponseEntity</span><span class="pun">&lt;&gt;(</span><span class="pln">ex</span><span class="pun">.</span><span class="pln">getMessage</span><span class="pun">(),</span><span class="pln"> </span><span class="typ">HttpStatus</span><span class="pun">.</span><span class="pln">BAD_REQUEST</span><span class="pun">);</span><br><span class="pln">    </span><span class="pun">}</span><br><br><span class="pln">    </span><span class="lit">@ExceptionHandler</span><span class="pun">(</span><span class="typ">Exception</span><span class="pun">.</span><span class="kwd">class</span><span class="pun">)</span><br><span class="pln">    </span><span class="kwd">public</span><span class="pln"> </span><span class="typ">ResponseEntity</span><span class="pun">&lt;</span><span class="typ">String</span><span class="pun">&gt;</span><span class="pln"> handleGeneralException</span><span class="pun">(</span><span class="typ">Exception</span><span class="pln"> ex</span><span class="pun">)</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">        </span><span class="kwd">return</span><span class="pln"> </span><span class="kwd">new</span><span class="pln"> </span><span class="typ">ResponseEntity</span><span class="pun">&lt;&gt;(</span><span class="str">"An error occurred: "</span><span class="pln"> </span><span class="pun">+</span><span class="pln"> ex</span><span class="pun">.</span><span class="pln">getMessage</span><span class="pun">(),</span><span class="pln"> </span><span class="typ">HttpStatus</span><span class="pun">.</span><span class="pln">INTERNAL_SERVER_ERROR</span><span class="pun">);</span><br><span class="pln">    </span><span class="pun">}</span><br><span class="pun">}</span></li></ol>
+          <div class="code-block-actions z-0 single-line">
+            <button title="Copy" class="action-code-block copy-code-block">
+              <i class="fa fa-copy" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-copy-9">Copied!</span>
+            </button>
+            <button title="Toggle Wrap" class="action-code-block wrap-code-block">
+              <i class="fa fa-align-left" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-wrap-9">Wrap Toggled!</span>
+            </button>
+            
+            
+          </div>
+        </pre></td>
+</tr>
+<tr>
+<td><strong>Application properties in YAML:</strong> <br> Convert application properties to YAML format.</td>
+<td><pre class="prettyprint linenums prettyprinted" style=""><ol class="formatted-line-numbers"><li>1</li></ol><ol class="linenums"><li class="L0"><span class="pln">server</span><span class="pun">:</span><br><span class="pln">  port</span><span class="pun">:</span><span class="pln"> </span><span class="lit">9090</span></li></ol>
+          <div class="code-block-actions z-0 single-line">
+            <button title="Copy" class="action-code-block copy-code-block">
+              <i class="fa fa-copy" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-copy-10">Copied!</span>
+            </button>
+            <button title="Toggle Wrap" class="action-code-block wrap-code-block">
+              <i class="fa fa-align-left" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-wrap-10">Wrap Toggled!</span>
+            </button>
+            
+            
+          </div>
+        </pre></td>
+</tr>
+</tbody></table>
+<div class="page-footer"><button class="previous"></button><button class="next"></button></div></div><div class="page" id="page-4" style="display:none;"><h1 class="pageTitle">REST API versioning</h1>
+<table>
+<thead>
+<tr>
+<th><strong>Description</strong></th>
+<th><strong>Example</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Defining a simple REST controller (Version 1):</strong> <br> Create a Spring Boot REST controller to handle API requests for version 1.</td>
+<td><pre class="prettyprint linenums prettyprinted" style=""><ol class="formatted-line-numbers"><li>1</li></ol><ol class="linenums"><li class="L0"><span class="lit">@RestController</span><br><span class="kwd">public</span><span class="pln"> </span><span class="kwd">class</span><span class="pln"> </span><span class="typ">GreetingControllerV1</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">    </span><span class="lit">@GetMapping</span><span class="pun">(</span><span class="str">"/api/v1/greeting"</span><span class="pun">)</span><br><span class="pln">    </span><span class="kwd">public</span><span class="pln"> </span><span class="typ">String</span><span class="pln"> getGreetingV1</span><span class="pun">()</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">        </span><span class="kwd">return</span><span class="pln"> </span><span class="str">"Hello, World! - v1"</span><span class="pun">;</span><br><span class="pln">    </span><span class="pun">}</span><br><span class="pun">}</span></li></ol>
+          <div class="code-block-actions z-0 single-line">
+            <button title="Copy" class="action-code-block copy-code-block">
+              <i class="fa fa-copy" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-copy-11">Copied!</span>
+            </button>
+            <button title="Toggle Wrap" class="action-code-block wrap-code-block">
+              <i class="fa fa-align-left" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-wrap-11">Wrap Toggled!</span>
+            </button>
+            
+            
+          </div>
+        </pre></td>
+</tr>
+<tr>
+<td><strong>Defining a simple REST controller (Version 2):</strong> <br> Create another controller to handle version 2 of the API.</td>
+<td><pre class="prettyprint linenums prettyprinted" style=""><ol class="formatted-line-numbers"><li>1</li></ol><ol class="linenums"><li class="L0"><span class="lit">@RestController</span><br><span class="kwd">public</span><span class="pln"> </span><span class="kwd">class</span><span class="pln"> </span><span class="typ">GreetingControllerV2</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">    </span><span class="lit">@GetMapping</span><span class="pun">(</span><span class="str">"/api/v2/greeting"</span><span class="pun">)</span><br><span class="pln">    </span><span class="kwd">public</span><span class="pln"> </span><span class="typ">String</span><span class="pln"> getGreetingV2</span><span class="pun">()</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">        </span><span class="kwd">return</span><span class="pln"> </span><span class="str">"Hello, Universe! - v2"</span><span class="pun">;</span><br><span class="pln">    </span><span class="pun">}</span><br><span class="pun">}</span></li></ol>
+          <div class="code-block-actions z-0 single-line">
+            <button title="Copy" class="action-code-block copy-code-block">
+              <i class="fa fa-copy" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-copy-12">Copied!</span>
+            </button>
+            <button title="Toggle Wrap" class="action-code-block wrap-code-block">
+              <i class="fa fa-align-left" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-wrap-12">Wrap Toggled!</span>
+            </button>
+            
+            
+          </div>
+        </pre></td>
+</tr>
+<tr>
+<td><strong>Running the Spring Boot application:</strong> <br> Start the application using Maven.</td>
+<td><pre class="prettyprint linenums prettyprinted" style=""><ol class="formatted-line-numbers"><li>1</li></ol><ol class="linenums"><li class="L0"><span class="pln">mvn spring</span><span class="pun">-</span><span class="pln">boot</span><span class="pun">:</span><span class="pln">run</span></li></ol>
+          <div class="code-block-actions z-0 single-line">
+            <button title="Copy" class="action-code-block copy-code-block">
+              <i class="fa fa-copy" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-copy-13">Copied!</span>
+            </button>
+            <button title="Toggle Wrap" class="action-code-block wrap-code-block">
+              <i class="fa fa-align-left" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-wrap-13">Wrap Toggled!</span>
+            </button>
+            
+            
+          </div>
+        </pre></td>
+</tr>
+<tr>
+<td><strong>Accessing API endpoints:</strong> <br> Use a browser or a tool like <code>curl</code> to test the API.</td>
+<td><pre class="prettyprint linenums prettyprinted" style=""><ol class="formatted-line-numbers"><li>1</li></ol><ol class="linenums"><li class="L0"><a href="http://localhost:8080/api/v1/greeting" target="_blank" rel="noopener noreferrer"><span class="pln">http</span><span class="pun">:</span><span class="com">//localhost:8080/api/v1/greeting</span></a></li></ol>
+          <div class="code-block-actions z-0 single-line">
+            <button title="Copy" class="action-code-block copy-code-block">
+              <i class="fa fa-copy" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-copy-14">Copied!</span>
+            </button>
+            <button title="Toggle Wrap" class="action-code-block wrap-code-block">
+              <i class="fa fa-align-left" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-wrap-14">Wrap Toggled!</span>
+            </button>
+            
+            
+          </div>
+        </pre><br><pre class="prettyprint linenums prettyprinted" style=""><ol class="formatted-line-numbers"><li>1</li></ol><ol class="linenums"><li class="L0"><a href="http://localhost:8080/api/v2/greeting" target="_blank" rel="noopener noreferrer"><span class="pln">http</span><span class="pun">:</span><span class="com">//localhost:8080/api/v2/greeting</span></a></li></ol>
+          <div class="code-block-actions z-0 single-line">
+            <button title="Copy" class="action-code-block copy-code-block">
+              <i class="fa fa-copy" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-copy-15">Copied!</span>
+            </button>
+            <button title="Toggle Wrap" class="action-code-block wrap-code-block">
+              <i class="fa fa-align-left" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-wrap-15">Wrap Toggled!</span>
+            </button>
+            
+            
+          </div>
+        </pre></td>
+</tr>
+</tbody></table>
+<div class="page-footer"><button class="previous"></button><button class="next"></button></div></div><div class="page" id="page-5" style="display:none;"><h1 class="pageTitle">Sending and recieving data using REST API parameters</h1>
+<table>
+<thead>
+<tr>
+<th><strong>Description</strong></th>
+<th><strong>Example</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Sending data with a GET request:</strong> <br> A GET request retrieves data and can include parameters in the URL.</td>
+<td><pre class="prettyprint linenums prettyprinted" style=""><ol class="formatted-line-numbers"><li>1</li></ol><ol class="linenums"><li class="L0"><span class="lit">@RestController</span><br><span class="lit">@RequestMapping</span><span class="pun">(</span><span class="str">"/api"</span><span class="pun">)</span><br><span class="kwd">public</span><span class="pln"> </span><span class="kwd">class</span><span class="pln"> </span><span class="typ">DataController</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">    </span><span class="lit">@GetMapping</span><span class="pun">(</span><span class="str">"/data"</span><span class="pun">)</span><br><span class="pln">    </span><span class="kwd">public</span><span class="pln"> </span><span class="typ">String</span><span class="pln"> getData</span><span class="pun">(</span><span class="lit">@RequestParam</span><span class="pun">(</span><span class="pln">value </span><span class="pun">=</span><span class="pln"> </span><span class="str">"name"</span><span class="pun">,</span><span class="pln"> defaultValue </span><span class="pun">=</span><span class="pln"> </span><span class="str">"World"</span><span class="pun">)</span><span class="pln"> </span><span class="typ">String</span><span class="pln"> name</span><span class="pun">)</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">        </span><span class="kwd">return</span><span class="pln"> </span><span class="str">"Hello, "</span><span class="pln"> </span><span class="pun">+</span><span class="pln"> name </span><span class="pun">+</span><span class="pln"> </span><span class="str">"!"</span><span class="pun">;</span><br><span class="pln">    </span><span class="pun">}</span><br><span class="pun">}</span></li></ol>
+          <div class="code-block-actions z-0 single-line">
+            <button title="Copy" class="action-code-block copy-code-block">
+              <i class="fa fa-copy" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-copy-16">Copied!</span>
+            </button>
+            <button title="Toggle Wrap" class="action-code-block wrap-code-block">
+              <i class="fa fa-align-left" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-wrap-16">Wrap Toggled!</span>
+            </button>
+            
+            
+          </div>
+        </pre></td>
+</tr>
+<tr>
+<td><strong>Sending data with a POST request:</strong> <br> A POST request is used to create new resources.</td>
+<td><pre class="prettyprint linenums prettyprinted" style=""><ol class="formatted-line-numbers"><li>1</li></ol><ol class="linenums"><li class="L0"><span class="lit">@RestController</span><br><span class="lit">@RequestMapping</span><span class="pun">(</span><span class="str">"/api"</span><span class="pun">)</span><br><span class="kwd">public</span><span class="pln"> </span><span class="kwd">class</span><span class="pln"> </span><span class="typ">UserController</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">    </span><span class="lit">@PostMapping</span><span class="pun">(</span><span class="str">"/users"</span><span class="pun">)</span><br><span class="pln">    </span><span class="kwd">public</span><span class="pln"> </span><span class="typ">String</span><span class="pln"> createUser</span><span class="pun">(</span><span class="lit">@RequestBody</span><span class="pln"> </span><span class="typ">User</span><span class="pln"> user</span><span class="pun">)</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">        </span><span class="kwd">return</span><span class="pln"> </span><span class="str">"User created with name: "</span><span class="pln"> </span><span class="pun">+</span><span class="pln"> user</span><span class="pun">.</span><span class="pln">getName</span><span class="pun">();</span><br><span class="pln">    </span><span class="pun">}</span><br><span class="pun">}</span></li></ol>
+          <div class="code-block-actions z-0 single-line">
+            <button title="Copy" class="action-code-block copy-code-block">
+              <i class="fa fa-copy" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-copy-17">Copied!</span>
+            </button>
+            <button title="Toggle Wrap" class="action-code-block wrap-code-block">
+              <i class="fa fa-align-left" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-wrap-17">Wrap Toggled!</span>
+            </button>
+            
+            
+          </div>
+        </pre></td>
+</tr>
+<tr>
+<td><strong>Sending data with a PUT request:</strong> <br> A PUT request updates an existing resource.</td>
+<td><pre class="prettyprint linenums prettyprinted" style=""><ol class="formatted-line-numbers"><li>1</li></ol><ol class="linenums"><li class="L0"><span class="lit">@RestController</span><br><span class="lit">@RequestMapping</span><span class="pun">(</span><span class="str">"/api"</span><span class="pun">)</span><br><span class="kwd">public</span><span class="pln"> </span><span class="kwd">class</span><span class="pln"> </span><span class="typ">ProductController</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">    </span><span class="lit">@PutMapping</span><span class="pun">(</span><span class="str">"/products/{id}"</span><span class="pun">)</span><br><span class="pln">    </span><span class="kwd">public</span><span class="pln"> </span><span class="typ">String</span><span class="pln"> updateProduct</span><span class="pun">(</span><span class="lit">@PathVariable</span><span class="pln"> </span><span class="typ">Long</span><span class="pln"> id</span><span class="pun">,</span><span class="pln"> </span><span class="lit">@RequestBody</span><span class="pln"> </span><span class="typ">Product</span><span class="pln"> product</span><span class="pun">)</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">        </span><span class="kwd">return</span><span class="pln"> </span><span class="str">"Product with ID "</span><span class="pln"> </span><span class="pun">+</span><span class="pln"> id </span><span class="pun">+</span><span class="pln"> </span><span class="str">" updated to name: "</span><span class="pln"> </span><span class="pun">+</span><span class="pln"> product</span><span class="pun">.</span><span class="pln">getName</span><span class="pun">();</span><br><span class="pln">    </span><span class="pun">}</span><br><span class="pun">}</span></li></ol>
+          <div class="code-block-actions z-0 single-line">
+            <button title="Copy" class="action-code-block copy-code-block">
+              <i class="fa fa-copy" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-copy-18">Copied!</span>
+            </button>
+            <button title="Toggle Wrap" class="action-code-block wrap-code-block">
+              <i class="fa fa-align-left" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-wrap-18">Wrap Toggled!</span>
+            </button>
+            
+            
+          </div>
+        </pre></td>
+</tr>
+<tr>
+<td><strong>Sending data with a DELETE request:</strong> <br> A DELETE request removes a resource by its ID.</td>
+<td><pre class="prettyprint linenums prettyprinted" style=""><ol class="formatted-line-numbers"><li>1</li></ol><ol class="linenums"><li class="L0"><span class="lit">@RestController</span><br><span class="lit">@RequestMapping</span><span class="pun">(</span><span class="str">"/api"</span><span class="pun">)</span><br><span class="kwd">public</span><span class="pln"> </span><span class="kwd">class</span><span class="pln"> </span><span class="typ">OrderController</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">    </span><span class="lit">@DeleteMapping</span><span class="pun">(</span><span class="str">"/orders/{id}"</span><span class="pun">)</span><br><span class="pln">    </span><span class="kwd">public</span><span class="pln"> </span><span class="typ">String</span><span class="pln"> deleteOrder</span><span class="pun">(</span><span class="lit">@PathVariable</span><span class="pln"> </span><span class="typ">Long</span><span class="pln"> id</span><span class="pun">)</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">        </span><span class="kwd">return</span><span class="pln"> </span><span class="str">"Order with ID "</span><span class="pln"> </span><span class="pun">+</span><span class="pln"> id </span><span class="pun">+</span><span class="pln"> </span><span class="str">" has been deleted."</span><span class="pun">;</span><br><span class="pln">    </span><span class="pun">}</span><br><span class="pun">}</span></li></ol>
+          <div class="code-block-actions z-0 single-line">
+            <button title="Copy" class="action-code-block copy-code-block">
+              <i class="fa fa-copy" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-copy-19">Copied!</span>
+            </button>
+            <button title="Toggle Wrap" class="action-code-block wrap-code-block">
+              <i class="fa fa-align-left" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-wrap-19">Wrap Toggled!</span>
+            </button>
+            
+            
+          </div>
+        </pre></td>
+</tr>
+<tr>
+<td><strong>Cumulative example - Managing books:</strong> <br> A simple API to manage a collection of books.</td>
+<td><pre class="prettyprint linenums prettyprinted" style=""><ol class="formatted-line-numbers"><li>1</li></ol><ol class="linenums"><li class="L0"><span class="lit">@RestController</span><br><span class="lit">@RequestMapping</span><span class="pun">(</span><span class="str">"/api"</span><span class="pun">)</span><br><span class="kwd">public</span><span class="pln"> </span><span class="kwd">class</span><span class="pln"> </span><span class="typ">BookController</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">    </span><span class="kwd">private</span><span class="pln"> </span><span class="typ">Map</span><span class="pun">&lt;</span><span class="typ">Long</span><span class="pun">,</span><span class="pln"> </span><span class="typ">Book</span><span class="pun">&gt;</span><span class="pln"> bookRepository </span><span class="pun">=</span><span class="pln"> </span><span class="kwd">new</span><span class="pln"> </span><span class="typ">HashMap</span><span class="pun">&lt;&gt;();</span><br><span class="pln">    </span><span class="lit">@GetMapping</span><span class="pun">(</span><span class="str">"/books/{id}"</span><span class="pun">)</span><br><span class="pln">    </span><span class="kwd">public</span><span class="pln"> </span><span class="typ">Book</span><span class="pln"> getBook</span><span class="pun">(</span><span class="lit">@PathVariable</span><span class="pln"> </span><span class="typ">Long</span><span class="pln"> id</span><span class="pun">)</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">        </span><span class="kwd">return</span><span class="pln"> bookRepository</span><span class="pun">.</span><span class="kwd">get</span><span class="pun">(</span><span class="pln">id</span><span class="pun">);</span><br><span class="pln">    </span><span class="pun">}</span><br><span class="pln">    </span><span class="lit">@PostMapping</span><span class="pun">(</span><span class="str">"/books"</span><span class="pun">)</span><br><span class="pln">    </span><span class="kwd">public</span><span class="pln"> </span><span class="typ">String</span><span class="pln"> addBook</span><span class="pun">(</span><span class="lit">@RequestBody</span><span class="pln"> </span><span class="typ">Book</span><span class="pln"> book</span><span class="pun">)</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">        bookRepository</span><span class="pun">.</span><span class="pln">put</span><span class="pun">(</span><span class="pln">book</span><span class="pun">.</span><span class="pln">getId</span><span class="pun">(),</span><span class="pln"> book</span><span class="pun">);</span><br><span class="pln">        </span><span class="kwd">return</span><span class="pln"> </span><span class="str">"Book added with ID: "</span><span class="pln"> </span><span class="pun">+</span><span class="pln"> book</span><span class="pun">.</span><span class="pln">getId</span><span class="pun">();</span><br><span class="pln">    </span><span class="pun">}</span><br><span class="pln">    </span><span class="lit">@PutMapping</span><span class="pun">(</span><span class="str">"/books/{id}"</span><span class="pun">)</span><br><span class="pln">    </span><span class="kwd">public</span><span class="pln"> </span><span class="typ">String</span><span class="pln"> updateBook</span><span class="pun">(</span><span class="lit">@PathVariable</span><span class="pln"> </span><span class="typ">Long</span><span class="pln"> id</span><span class="pun">,</span><span class="pln"> </span><span class="lit">@RequestBody</span><span class="pln"> </span><span class="typ">Book</span><span class="pln"> book</span><span class="pun">)</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">        </span><span class="kwd">if</span><span class="pln"> </span><span class="pun">(!</span><span class="pln">bookRepository</span><span class="pun">.</span><span class="pln">containsKey</span><span class="pun">(</span><span class="pln">id</span><span class="pun">))</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">            </span><span class="kwd">return</span><span class="pln"> </span><span class="str">"Book not found!"</span><span class="pun">;</span><br><span class="pln">        </span><span class="pun">}</span><br><span class="pln">        bookRepository</span><span class="pun">.</span><span class="pln">put</span><span class="pun">(</span><span class="pln">id</span><span class="pun">,</span><span class="pln"> book</span><span class="pun">);</span><br><span class="pln">        </span><span class="kwd">return</span><span class="pln"> </span><span class="str">"Book updated with ID: "</span><span class="pln"> </span><span class="pun">+</span><span class="pln"> id</span><span class="pun">;</span><br><span class="pln">    </span><span class="pun">}</span><br><span class="pln">    </span><span class="lit">@DeleteMapping</span><span class="pun">(</span><span class="str">"/books/{id}"</span><span class="pun">)</span><br><span class="pln">    </span><span class="kwd">public</span><span class="pln"> </span><span class="typ">String</span><span class="pln"> deleteBook</span><span class="pun">(</span><span class="lit">@PathVariable</span><span class="pln"> </span><span class="typ">Long</span><span class="pln"> id</span><span class="pun">)</span><span class="pln"> </span><span class="pun">{</span><br><span class="pln">        bookRepository</span><span class="pun">.</span><span class="pln">remove</span><span class="pun">(</span><span class="pln">id</span><span class="pun">);</span><br><span class="pln">        </span><span class="kwd">return</span><span class="pln"> </span><span class="str">"Book deleted with ID: "</span><span class="pln"> </span><span class="pun">+</span><span class="pln"> id</span><span class="pun">;</span><br><span class="pln">    </span><span class="pun">}</span><br><span class="pun">}</span></li></ol>
+          <div class="code-block-actions z-0 single-line">
+            <button title="Copy" class="action-code-block copy-code-block">
+              <i class="fa fa-copy" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-copy-20">Copied!</span>
+            </button>
+            <button title="Toggle Wrap" class="action-code-block wrap-code-block">
+              <i class="fa fa-align-left" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-wrap-20">Wrap Toggled!</span>
+            </button>
+            
+            
+          </div>
+        </pre></td>
+</tr>
+<tr>
+<td><strong>Testing the API:</strong> <br> Sample curl commands for sending data.</td>
+<td><pre class="prettyprint linenums prettyprinted" style=""><ol class="formatted-line-numbers"><li>1</li></ol><ol class="linenums"><li class="L0"><span class="com"># GET request with query parameters</span><br><span class="pln">curl </span><span class="pun">-</span><span class="pln">X GET </span><span class="str">"</span><a href="http://localhost:8080/api/products?category=electronics&amp;sort=price%22" target="_blank" rel="noopener noreferrer"><span class="str">http://localhost:8080/api/products?category=electronics&amp;sort=price"</span></a><br><br><span class="com"># POST request with JSON body</span><br><span class="pln">curl </span><span class="pun">-</span><span class="pln">X POST </span><span class="str">"</span><a href="http://localhost:8080/api/users%22" target="_blank" rel="noopener noreferrer"><span class="str">http://localhost:8080/api/users"</span></a><span class="pln"> \ </span><br><span class="pln">     </span><span class="pun">-</span><span class="pln">H </span><span class="str">"Content-Type: application/json"</span><span class="pln"> \ </span><br><span class="pln">     </span><span class="pun">-</span><span class="pln">d </span><span class="str">'{"name": "John Doe", "email": "</span><a href="mailto:john.doe@example.com" target="_blank" rel="noopener noreferrer"><span class="str">john.doe@example.com</span></a><span class="str">"}'</span></li></ol>
+          <div class="code-block-actions z-0 single-line">
+            <button title="Copy" class="action-code-block copy-code-block">
+              <i class="fa fa-copy" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-copy-21">Copied!</span>
+            </button>
+            <button title="Toggle Wrap" class="action-code-block wrap-code-block">
+              <i class="fa fa-align-left" aria-hidden="true"></i>
+              <span class="popuptext" id="md-code-block-wrap-21">Wrap Toggled!</span>
+            </button>
+            
+            
+          </div>
+        </pre></td>
+</tr>
+</tbody></table>
+<h2><span class="header-link octicon octicon-link"></span>Author(s)</h2><p>Ramanujam Srinivasan<br>Lavanya Thiruvali Sunderarajan</p>
+<div class="page-footer"><button class="previous"></button></div></div></div></div></div>
+<div class="editormd-container-mask" style="display: none;"></div>
+<div class="editormd-mask"></div></div>
+</div>
+
+<script src="./CheatCode for De[[dive into S[ringBoot_files/popper.min.js.download"></script>
+<script src="./CheatCode for De[[dive into S[ringBoot_files/tippy-bundle.umd.min.js.download"></script>
+
+<script src="./CheatCode for De[[dive into S[ringBoot_files/he.js.download"></script>
+<script type="text/javascript" src="./CheatCode for De[[dive into S[ringBoot_files/iframeResizer.contentWindow.min.js.download"></script>
+ 
+<script src="./CheatCode for De[[dive into S[ringBoot_files/plyr.polyfilled.js.download"></script>
+<link rel="stylesheet" href="./CheatCode for De[[dive into S[ringBoot_files/plyr.css">
+<link rel="stylesheet" href="./CheatCode for De[[dive into S[ringBoot_files/custom_plyr.css">
+
+<script src="./CheatCode for De[[dive into S[ringBoot_files/jquery.min.js.download"></script>
+<script src="./CheatCode for De[[dive into S[ringBoot_files/editormd.js.download"></script>
+
+<script src="./CheatCode for De[[dive into S[ringBoot_files/en.js.download"></script>
+
+<script src="./CheatCode for De[[dive into S[ringBoot_files/common.js.download"></script>
+<script src="./CheatCode for De[[dive into S[ringBoot_files/render.js.download"></script>
+
+<script type="text/javascript">
+    var authorEditor = $(function () {
+        let metadata = he.decode('{&quot;markdown-version&quot;:&quot;v1&quot;,&quot;tool-type&quot;:&quot;theia&quot;,&quot;locales-url&quot;:&quot;https://cf-courses-data.static.labs.skills.network/ES-VzqxTcWdNK7Gi6gc-Tg/Coding%20Cheatsheet%20Module%202-v1-locales.json?t&#x3D;1751544746&quot;}')
+        injectMetadata(metadata)
+
+        let token = findGetParameter("token");
+        let LABS_BASE_URL = 'https://labs.cognitiveclass.ai';
+        let asset_library_prefix_url = 'https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/MG6wiWh6Lmxws9cqxmSJZA';
+        let tool_type = "theia";
+        let filename = `Generative%20AI%20in%20Action-v1.md`;
+        let audioFileUrl = ``
+        let localesUrl = `https://cf-courses-data.static.labs.skills.network/ES-VzqxTcWdNK7Gi6gc-Tg/Coding%20Cheatsheet%20Module%202-v1-locales.json?t&#x3D;1751544746`;
+        let launch_presentation_locale = ``;
+        let currentTheme = localStorage.getItem("theme") || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? "dark" : "default");
+
+        return authorEditor = editormd("test-editormd", "3.9.3", {
+            tool_type,
+            filename,
+            audioFileUrl,
+            localesUrl,
+            width: "100%",
+            //height: "100%",
+            autoHeight: true,
+            // mode: 'markdown',
+            theme: currentTheme,
+            previewTheme: currentTheme,
+            editorTheme: currentTheme === "dark" ? "pastel-on-dark" : "default",
+            readOnly: true,
+            pluginPath: 'plugins/',
+            syncScrolling: false,
+            htmlDecode: 'img',
+            path: 'editormd/lib/',
+            watch: false,
+            // markdown,
+            toolbar: false,
+            atLink: false,
+            toc: true,
+            tocm: true,
+            tocDropdown: false,
+            tocTitle: "Table of Contents For your lab!",
+            tex: true,
+            flowChart: true,
+            sequenceDiagram: true,
+            codeFold: true, // Doesn't do anything?
+            taskList: true,
+            emoji: true,
+            saveMarkdownToTextarea: true,
+
+            onresize: function () {
+                $("html,body").css("overflow", "hidden");
+
+                this.preview.css({
+                    width: $(window).width(),
+                    height: $(window).height()
+                })
+
+                adjustProgressBarWidth()
+            },
+            fixCodeBlocks: function () {
+                adjustCodeBlocks(this);
+            },
+            onchange: function () { // called after marked finsihed its rendering
+                fixEncoding(this);
+
+                if (this.settings.tool_type != "instructional-lab") {
+                    fixCustomPlugins(this, 'https://reward.skills.network/claim');
+                }
+            },
+            onload: function () {
+                $(".markdown-body").addClass("hidden")
+                $("[type=\"file\"]").bind("change", function () {
+                    alert($(this).val());
+                    authorEditor.cm.replaceSelection($(this).val());
+                    console.log($(this).val(), authorEditor);
+                });
+
+                this.fullscreen();
+                this.previewing();
+
+                setPreviewWatchToolbar(this);
+
+                if (tool_type != "instructional-lab") {
+                    fixCustomPlugins(this, 'https://reward.skills.network/claim');
+                }
+                else {
+                    if(audioFileUrl) {
+                        addAudioWidget(this, audioFileUrl);
+                    }
+                }
+
+                let langParam = findGetParameter("lang");
+
+                function determineLanguage() {
+                    if (langParam) {
+                        return bcp47ToISO6391(langParam) || langParam.toUpperCase();
+                    } else if (launch_presentation_locale) {
+                        return bcp47ToISO6391(launch_presentation_locale);
+                    } else if (localStorage.getItem("preferredLanguage")) {
+                        return localStorage.getItem("preferredLanguage").toUpperCase();
+                    } else {
+                        return null;
+                    }
+                }
+
+                const preferredLanguage = determineLanguage();
+
+                setTranslationContent(preferredLanguage).finally(() => {
+                    this.setMarkdown(this.getMarkdown());
+                    this.previewing();
+                    $(".markdown-body").removeClass("hidden")
+                });
+
+                setAssetLibraryPrefixUrl(asset_library_prefix_url);
+                //comms with UI
+                setParentUrl(LABS_BASE_URL);
+                establishCommsWithUI(this);
+                //let the UI know that the author-ide has loaded
+                requestToUI({ type: "frame_loaded" });
+            }
+        });
+    });
+</script>
+
+
+<script src="./CheatCode for De[[dive into S[ringBoot_files/bootstrap.bundle.min.js.download"></script>
+
+</body></html>
